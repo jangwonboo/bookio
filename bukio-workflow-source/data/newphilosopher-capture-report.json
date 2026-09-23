@@ -1,0 +1,219 @@
+{
+  "created_at": "2026-09-22T11:10:14.512544+00:00",
+  "volumes": [
+    1,
+    2,
+    3
+  ],
+  "total_pages": 532,
+  "target": {
+    "pixels": [
+      2650,
+      3600
+    ],
+    "dpi": [
+      300,
+      300
+    ],
+    "page_mm": [
+      224.3666666667,
+      304.8
+    ],
+    "page_points": [
+      636,
+      864
+    ],
+    "method": "Rendered browser screenshots, inset crop, white padding; no post-capture scaling",
+    "padding_pixels": {
+      "left": 3,
+      "right": 3,
+      "top": 0,
+      "bottom": 1
+    }
+  },
+  "reference": {
+    "file": "newphilosopher_vol35.pdf",
+    "pixels": [
+      2644,
+      3599
+    ],
+    "dpi": [
+      300,
+      300
+    ],
+    "page_mm": [
+      223.8586666667,
+      304.7153333333
+    ],
+    "rounded_output_page_size_difference_mm": [
+      0.508,
+      0.0846666667
+    ]
+  },
+  "books": [
+    {
+      "volume": 1,
+      "title": "뉴필로소퍼 vol.1 너무 많은 접속의 시대",
+      "file": "newphilosopher_vol01.pdf",
+      "source_url": "https://newphilosopher.co.kr/@ke5429/cover",
+      "verification": {
+        "pages": 168,
+        "pixel_dimensions": [
+          2650,
+          3600
+        ],
+        "page_points": [
+          636.0,
+          864.0
+        ],
+        "page_mm": [
+          224.36666666666667,
+          304.79999999999995
+        ],
+        "uniform_page_boxes": true,
+        "min_dpi": 300.0,
+        "bytes": 334049495,
+        "reviewed_duplicate_groups": [],
+        "visual_review_required": true
+      },
+      "normalization": {
+        "method": "white_padding_no_resize",
+        "source_pixels": [
+          2644,
+          3599
+        ],
+        "output_pixels": [
+          2650,
+          3600
+        ],
+        "offset_xy": [
+          3,
+          0
+        ],
+        "jpeg_quality": 97,
+        "jpeg_subsampling": 0
+      },
+      "visual_review": {
+        "all_capture_pages_contact_sheets": "passed",
+        "pdf_representative_pages": "passed",
+        "intentional_repeated_inside_covers": []
+      }
+    },
+    {
+      "volume": 2,
+      "title": "뉴필로소퍼 vol.2 상품화된 세계 속의 인간",
+      "file": "newphilosopher_vol02.pdf",
+      "source_url": "https://newphilosopher.co.kr/@ke5430/cover",
+      "verification": {
+        "pages": 172,
+        "pixel_dimensions": [
+          2650,
+          3600
+        ],
+        "page_points": [
+          636.0,
+          864.0
+        ],
+        "page_mm": [
+          224.36666666666667,
+          304.79999999999995
+        ],
+        "uniform_page_boxes": true,
+        "min_dpi": 300.0,
+        "bytes": 293367132,
+        "reviewed_duplicate_groups": [
+          [
+            2,
+            171
+          ]
+        ],
+        "visual_review_required": true
+      },
+      "normalization": {
+        "method": "white_padding_no_resize",
+        "source_pixels": [
+          2644,
+          3599
+        ],
+        "output_pixels": [
+          2650,
+          3600
+        ],
+        "offset_xy": [
+          3,
+          0
+        ],
+        "jpeg_quality": 97,
+        "jpeg_subsampling": 0
+      },
+      "visual_review": {
+        "all_capture_pages_contact_sheets": "passed",
+        "pdf_representative_pages": "passed",
+        "intentional_repeated_inside_covers": [
+          [
+            2,
+            171
+          ]
+        ]
+      }
+    },
+    {
+      "volume": 3,
+      "title": "뉴필로소퍼 vol.3 인생의 의미를 찾는다는 것",
+      "file": "newphilosopher_vol03.pdf",
+      "source_url": "https://newphilosopher.co.kr/@ke5431/cover",
+      "verification": {
+        "pages": 192,
+        "pixel_dimensions": [
+          2650,
+          3600
+        ],
+        "page_points": [
+          636.0,
+          864.0
+        ],
+        "page_mm": [
+          224.36666666666667,
+          304.79999999999995
+        ],
+        "uniform_page_boxes": true,
+        "min_dpi": 300.0,
+        "bytes": 339027006,
+        "reviewed_duplicate_groups": [
+          [
+            2,
+            191
+          ]
+        ],
+        "visual_review_required": true
+      },
+      "normalization": {
+        "method": "white_padding_no_resize",
+        "source_pixels": [
+          2644,
+          3599
+        ],
+        "output_pixels": [
+          2650,
+          3600
+        ],
+        "offset_xy": [
+          3,
+          0
+        ],
+        "jpeg_quality": 97,
+        "jpeg_subsampling": 0
+      },
+      "visual_review": {
+        "all_capture_pages_contact_sheets": "passed",
+        "pdf_representative_pages": "passed",
+        "intentional_repeated_inside_covers": [
+          [
+            2,
+            191
+          ]
+        ]
+      }
+    }
+  ]
+}

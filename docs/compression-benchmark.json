@@ -1,0 +1,287 @@
+{
+  "source": "vol27 PDF page19 / printed page17",
+  "source_pixels": [
+    2650,
+    3600
+  ],
+  "page_points": [
+    636,
+    864
+  ],
+  "photo_rectangle": [
+    480,
+    610,
+    2280,
+    1990
+  ],
+  "text_crop": [
+    535,
+    2050,
+    1435,
+    2410
+  ],
+  "timing_scope": "One run per setting; source decode, resize, encoding, lossless round-trip check and PDF writing; excludes rendering.",
+  "visual_review": "passed",
+  "results": [
+    {
+      "id": "original",
+      "label": "원본 JPEG 유지",
+      "dpi": 300,
+      "codec": "original",
+      "quality": null,
+      "pixels": [
+        2650,
+        3600
+      ],
+      "subsampling": 2,
+      "bytes": 1646927,
+      "seconds": 0.055,
+      "pdf": "variants/01_original.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 0.0,
+      "reduction_percent": 0.0
+    },
+    {
+      "id": "png300",
+      "label": "PNG/Flate 무손실",
+      "dpi": 300,
+      "codec": "png",
+      "quality": null,
+      "pixels": [
+        2650,
+        3600
+      ],
+      "subsampling": 2,
+      "bytes": 3613168,
+      "seconds": 1.335,
+      "pdf": "variants/02_png300.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 0.0,
+      "reduction_percent": -119.39
+    },
+    {
+      "id": "jpx300",
+      "label": "JPEG 2000 무손실",
+      "dpi": 300,
+      "codec": "jpx",
+      "quality": null,
+      "pixels": [
+        2650,
+        3600
+      ],
+      "subsampling": 2,
+      "bytes": 2458807,
+      "seconds": 1.432,
+      "pdf": "variants/03_jpx300.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 0.0,
+      "reduction_percent": -49.3
+    },
+    {
+      "id": "jpeg300q85",
+      "label": "JPEG Q85",
+      "dpi": 300,
+      "codec": "jpeg",
+      "quality": 85,
+      "pixels": [
+        2650,
+        3600
+      ],
+      "subsampling": 2,
+      "bytes": 668013,
+      "seconds": 0.139,
+      "pdf": "variants/04_jpeg300q85.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 0.9551,
+      "reduction_percent": 59.44
+    },
+    {
+      "id": "png200",
+      "label": "PNG/Flate 무손실",
+      "dpi": 200,
+      "codec": "png",
+      "quality": null,
+      "pixels": [
+        1767,
+        2400
+      ],
+      "subsampling": 2,
+      "bytes": 1962767,
+      "seconds": 0.755,
+      "pdf": "variants/05_png200.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 2.6588,
+      "reduction_percent": -19.18
+    },
+    {
+      "id": "jpx200",
+      "label": "JPEG 2000 무손실",
+      "dpi": 200,
+      "codec": "jpx",
+      "quality": null,
+      "pixels": [
+        1767,
+        2400
+      ],
+      "subsampling": 2,
+      "bytes": 1301474,
+      "seconds": 0.782,
+      "pdf": "variants/06_jpx200.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 2.6588,
+      "reduction_percent": 20.98
+    },
+    {
+      "id": "jpeg200q95",
+      "label": "JPEG Q95",
+      "dpi": 200,
+      "codec": "jpeg",
+      "quality": 95,
+      "pixels": [
+        1767,
+        2400
+      ],
+      "subsampling": 2,
+      "bytes": 607699,
+      "seconds": 0.223,
+      "pdf": "variants/07_jpeg200q95.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 2.802,
+      "reduction_percent": 63.1
+    },
+    {
+      "id": "jpeg200q85",
+      "label": "JPEG Q85",
+      "dpi": 200,
+      "codec": "jpeg",
+      "quality": 85,
+      "pixels": [
+        1767,
+        2400
+      ],
+      "subsampling": 2,
+      "bytes": 377761,
+      "seconds": 0.206,
+      "pdf": "variants/08_jpeg200q85.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 3.0197,
+      "reduction_percent": 77.06
+    },
+    {
+      "id": "jpeg200q85_444",
+      "label": "JPEG Q85 색상 4:4:4",
+      "dpi": 200,
+      "codec": "jpeg",
+      "quality": 85,
+      "pixels": [
+        1767,
+        2400
+      ],
+      "subsampling": 0,
+      "bytes": 441650,
+      "seconds": 0.22,
+      "pdf": "variants/09_jpeg200q85_444.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 3.0197,
+      "reduction_percent": 73.18
+    },
+    {
+      "id": "jpeg200q70",
+      "label": "JPEG Q70",
+      "dpi": 200,
+      "codec": "jpeg",
+      "quality": 70,
+      "pixels": [
+        1767,
+        2400
+      ],
+      "subsampling": 2,
+      "bytes": 274356,
+      "seconds": 0.211,
+      "pdf": "variants/10_jpeg200q70.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 3.3465,
+      "reduction_percent": 83.34
+    },
+    {
+      "id": "png150",
+      "label": "PNG/Flate 무손실",
+      "dpi": 150,
+      "codec": "png",
+      "quality": null,
+      "pixels": [
+        1325,
+        1800
+      ],
+      "subsampling": 2,
+      "bytes": 1221712,
+      "seconds": 0.46,
+      "pdf": "variants/11_png150.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 4.2708,
+      "reduction_percent": 25.82
+    },
+    {
+      "id": "jpeg150q85",
+      "label": "JPEG Q85",
+      "dpi": 150,
+      "codec": "jpeg",
+      "quality": 85,
+      "pixels": [
+        1325,
+        1800
+      ],
+      "subsampling": 2,
+      "bytes": 250387,
+      "seconds": 0.18,
+      "pdf": "variants/12_jpeg150q85.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 4.7542,
+      "reduction_percent": 84.8
+    },
+    {
+      "id": "jpeg150q70",
+      "label": "JPEG Q70",
+      "dpi": 150,
+      "codec": "jpeg",
+      "quality": 70,
+      "pixels": [
+        1325,
+        1800
+      ],
+      "subsampling": 2,
+      "bytes": 181355,
+      "seconds": 0.167,
+      "pdf": "variants/13_jpeg150q70.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 5.1838,
+      "reduction_percent": 88.99
+    },
+    {
+      "id": "hybrid",
+      "label": "글자 무손실 + 사진 JPEG Q85",
+      "dpi": 300,
+      "codec": "hybrid",
+      "quality": 85,
+      "pixels": [
+        2650,
+        3600
+      ],
+      "subsampling": 2,
+      "bytes": 1021660,
+      "seconds": 0.566,
+      "pdf": "variants/14_hybrid.pdf",
+      "checks_passed": true,
+      "text_pixel_mae": 0.0,
+      "reduction_percent": 37.97
+    }
+  ],
+  "hybrid_text_and_header_footer_exact": true,
+  "hybrid_render_difference_bbox": [
+    479,
+    610,
+    2280,
+    1990
+  ],
+  "visual_review_notes": "All full-page previews and native-scale text/photo crops reviewed. Hybrid preserves text and header/footer regions exactly; photo boundary includes a one-pixel rasterization edge. JPEG 300dpi Q85 preserves fine text well; 200dpi Q85 balances readability and size; 150dpi softens fine strokes."
+}

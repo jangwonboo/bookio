@@ -1,0 +1,4 @@
+interface:
+  display_name: "buk.io PDF 캡처·압축"
+  short_description: "전자책을 300dpi PDF로 캡처하고 원본을 보존한 별도 압축본 생성"
+  default_prompt: "$bukio-pdf-capture를 사용해 이 전자책을 300dpi PDF로 캡처하고, 원본을 보존한 JPEG Q85 압축본도 _sm 파일명으로 만들어 주세요."

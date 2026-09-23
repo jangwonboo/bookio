@@ -1,0 +1,2 @@
+# Only needed for the optional official skill frontmatter validator.
+PyYAML>=6,<7

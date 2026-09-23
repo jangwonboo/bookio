@@ -1,0 +1,2 @@
+bdc78e4ec3b654bfdb94db58c9f4f1b4ca9cdf71426f34136bff6ce3db15b399  bukio-pdf-capture-1.1.0.skill
+bdc78e4ec3b654bfdb94db58c9f4f1b4ca9cdf71426f34136bff6ce3db15b399  bukio-pdf-capture-1.1.0.zip

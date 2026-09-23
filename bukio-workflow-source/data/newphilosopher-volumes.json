@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "source_url": "https://newphilosopher.co.kr/",
+  "extracted_at": "2026-09-22T08:58:19.493Z",
+  "rule": "catalog cover image book ID -> /@{book_id}/cover",
+  "catalog_card_count": 36,
+  "book_count": 35,
+  "duplicates_removed": 0,
+  "missing_volumes": [],
+  "skipped": [
+    {
+      "title": "한국 스켑틱 vol.32 성격이란 무엇인가",
+      "reason": "different_publication"
+    }
+  ],
+  "books": [
+    {
+      "volume": 35,
+      "title": "뉴필로소퍼 VOL.35 한 걸음 늦게 찾아오는 지",
+      "output_filename": "newphilosopher_vol35.pdf",
+      "book_id": "kh1035",
+      "detail_url": "https://newphilosopher.co.kr/@kh1035",
+      "reader_url": "https://newphilosopher.co.kr/@kh1035/cover",
+      "cover_image_url": "https://contents.buk.io/@kh1035/static/cover/300/kh1035.jpg?1782893420679",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 34,
+      "title": "뉴필로소퍼 vol.34 관찰은 힘이 세다",
+      "output_filename": "newphilosopher_vol34.pdf",
+      "book_id": "kg9682",
+      "detail_url": "https://newphilosopher.co.kr/@kg9682",
+      "reader_url": "https://newphilosopher.co.kr/@kg9682/cover",
+      "cover_image_url": "https://contents.buk.io/@kg9682/static/cover/300/kg9682.jpg?1775460313857",
+      "verification": "browser_verified",
+      "observed_total_pages": 180
+    },
+    {
+      "volume": 33,
+      "title": "뉴필로소퍼 vol.33 감정은 '감정적'인 것이 아니다",
+      "output_filename": "newphilosopher_vol33.pdf",
+      "book_id": "kg9147",
+      "detail_url": "https://newphilosopher.co.kr/@kg9147",
+      "reader_url": "https://newphilosopher.co.kr/@kg9147/cover",
+      "cover_image_url": "https://contents.buk.io/@kg9147/static/cover/300/kg9147.jpg?1767947048985",
+      "verification": "browser_verified",
+      "observed_total_pages": 188
+    },
+    {
+      "volume": 32,
+      "title": "뉴필로소퍼 Vol.32 나는 연결되었다. 고로 존재한다.",
+      "output_filename": "newphilosopher_vol32.pdf",
+      "book_id": "kg8731",
+      "detail_url": "https://newphilosopher.co.kr/@kg8731",
+      "reader_url": "https://newphilosopher.co.kr/@kg8731/cover",
+      "cover_image_url": "https://contents.buk.io/@kg8731/static/cover/300/kg8731.jpg?1762239456860",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 31,
+      "title": "뉴필로소퍼 Vol.31 : 어차피 어쩔 수 없는 운이라면",
+      "output_filename": "newphilosopher_vol31.pdf",
+      "book_id": "kg5944",
+      "detail_url": "https://newphilosopher.co.kr/@kg5944",
+      "reader_url": "https://newphilosopher.co.kr/@kg5944/cover",
+      "cover_image_url": "https://contents.buk.io/@kg5944/static/cover/300/kg5944.jpg?1752113889792",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 30,
+      "title": "뉴필로소퍼 Vol.30 : 내가 한 선택이 내가 된다",
+      "output_filename": "newphilosopher_vol30.pdf",
+      "book_id": "kg4648",
+      "detail_url": "https://newphilosopher.co.kr/@kg4648",
+      "reader_url": "https://newphilosopher.co.kr/@kg4648/cover",
+      "cover_image_url": "https://contents.buk.io/@kg4648/static/cover/300/kg4648.jpg?1743486592989",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 29,
+      "title": "뉴필로소퍼 Vol.29 : 끝없이 새로움을 추구하는 인간",
+      "output_filename": "newphilosopher_vol29.pdf",
+      "book_id": "kg3938",
+      "detail_url": "https://newphilosopher.co.kr/@kg3938",
+      "reader_url": "https://newphilosopher.co.kr/@kg3938/cover",
+      "cover_image_url": "https://contents.buk.io/@kg3938/static/cover/300/kg3938.jpg?1737532896965",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 28,
+      "title": "뉴필로소퍼 Vol 28 : 좋은 삶은 무엇으로 결정되는가",
+      "output_filename": "newphilosopher_vol28.pdf",
+      "book_id": "kg2701",
+      "detail_url": "https://newphilosopher.co.kr/@kg2701",
+      "reader_url": "https://newphilosopher.co.kr/@kg2701/cover",
+      "cover_image_url": "https://contents.buk.io/@kg2701/static/cover/300/kg2701.jpg?1727853129925",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 27,
+      "title": "뉴필로소퍼 Vol 27 : 무엇을 위한 부인가",
+      "output_filename": "newphilosopher_vol27.pdf",
+      "book_id": "kf4063",
+      "detail_url": "https://newphilosopher.co.kr/@kf4063",
+      "reader_url": "https://newphilosopher.co.kr/@kf4063/cover",
+      "cover_image_url": "https://contents.buk.io/@kf4063/static/cover/300/kf4063.jpg?1720415432218",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 26,
+      "title": "뉴필로소퍼 vol.26 상실, 잃는다는 것에 대하여",
+      "output_filename": "newphilosopher_vol26.pdf",
+      "book_id": "ke8684",
+      "detail_url": "https://newphilosopher.co.kr/@ke8684",
+      "reader_url": "https://newphilosopher.co.kr/@ke8684/cover",
+      "cover_image_url": "https://contents.buk.io/@ke8684/static/cover/300/ke8684.jpg?1712653151571",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 25,
+      "title": "뉴필로소퍼 vol.25 갈등을 받아들이는 연습 갈등을 받아들이는 연습",
+      "output_filename": "newphilosopher_vol25.pdf",
+      "book_id": "ke6535",
+      "detail_url": "https://newphilosopher.co.kr/@ke6535",
+      "reader_url": "https://newphilosopher.co.kr/@ke6535/cover",
+      "cover_image_url": "https://contents.buk.io/@ke6535/static/cover/300/ke6535.jpg?1704853177753",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 24,
+      "title": "뉴필로소퍼 vol.24 나는 어떤 지능을 가졌을까?",
+      "output_filename": "newphilosopher_vol24.pdf",
+      "book_id": "ke5836",
+      "detail_url": "https://newphilosopher.co.kr/@ke5836",
+      "reader_url": "https://newphilosopher.co.kr/@ke5836/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5836/static/cover/300/ke5836.jpg?1696982636275",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 23,
+      "title": "뉴필로소퍼 vol.23",
+      "output_filename": "newphilosopher_vol23.pdf",
+      "book_id": "ke5534",
+      "detail_url": "https://newphilosopher.co.kr/@ke5534",
+      "reader_url": "https://newphilosopher.co.kr/@ke5534/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5534/static/cover/300/ke5534.jpg?1690425271375",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 22,
+      "title": "뉴필로소퍼 vol.22",
+      "output_filename": "newphilosopher_vol22.pdf",
+      "book_id": "ke5450",
+      "detail_url": "https://newphilosopher.co.kr/@ke5450",
+      "reader_url": "https://newphilosopher.co.kr/@ke5450/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5450/static/cover/300/ke5450.jpg?1690181688200",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 21,
+      "title": "뉴필로소퍼 vol.21",
+      "output_filename": "newphilosopher_vol21.pdf",
+      "book_id": "ke5449",
+      "detail_url": "https://newphilosopher.co.kr/@ke5449",
+      "reader_url": "https://newphilosopher.co.kr/@ke5449/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5449/static/cover/300/ke5449.jpg?1690181573563",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 20,
+      "title": "뉴필로소퍼 vol.20",
+      "output_filename": "newphilosopher_vol20.pdf",
+      "book_id": "ke5448",
+      "detail_url": "https://newphilosopher.co.kr/@ke5448",
+      "reader_url": "https://newphilosopher.co.kr/@ke5448/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5448/static/cover/300/ke5448.jpg?1690181457501",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 19,
+      "title": "뉴필로소퍼 vol.19",
+      "output_filename": "newphilosopher_vol19.pdf",
+      "book_id": "ke5447",
+      "detail_url": "https://newphilosopher.co.kr/@ke5447",
+      "reader_url": "https://newphilosopher.co.kr/@ke5447/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5447/static/cover/300/ke5447.jpg?1690181363173",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 18,
+      "title": "뉴필로소퍼 vol.18",
+      "output_filename": "newphilosopher_vol18.pdf",
+      "book_id": "ke5446",
+      "detail_url": "https://newphilosopher.co.kr/@ke5446",
+      "reader_url": "https://newphilosopher.co.kr/@ke5446/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5446/static/cover/300/ke5446.jpg?1690181272381",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 17,
+      "title": "뉴필로소퍼 vol.17",
+      "output_filename": "newphilosopher_vol17.pdf",
+      "book_id": "ke5445",
+      "detail_url": "https://newphilosopher.co.kr/@ke5445",
+      "reader_url": "https://newphilosopher.co.kr/@ke5445/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5445/static/cover/300/ke5445.jpg?1690181187773",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 16,
+      "title": "뉴필로소퍼 vol.16",
+      "output_filename": "newphilosopher_vol16.pdf",
+      "book_id": "ke5444",
+      "detail_url": "https://newphilosopher.co.kr/@ke5444",
+      "reader_url": "https://newphilosopher.co.kr/@ke5444/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5444/static/cover/300/ke5444.jpg?1690181070476",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 15,
+      "title": "뉴필로소퍼 vol.15",
+      "output_filename": "newphilosopher_vol15.pdf",
+      "book_id": "ke5443",
+      "detail_url": "https://newphilosopher.co.kr/@ke5443",
+      "reader_url": "https://newphilosopher.co.kr/@ke5443/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5443/static/cover/300/ke5443.jpg?1690180962506",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 14,
+      "title": "뉴필로소퍼 vol.14",
+      "output_filename": "newphilosopher_vol14.pdf",
+      "book_id": "ke5442",
+      "detail_url": "https://newphilosopher.co.kr/@ke5442",
+      "reader_url": "https://newphilosopher.co.kr/@ke5442/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5442/static/cover/300/ke5442.jpg?1690180845839",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 13,
+      "title": "뉴필로소퍼 vol.13 부조리한 삶 속에서 목표를 갖는다는 것",
+      "output_filename": "newphilosopher_vol13.pdf",
+      "book_id": "ke5441",
+      "detail_url": "https://newphilosopher.co.kr/@ke5441",
+      "reader_url": "https://newphilosopher.co.kr/@ke5441/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5441/static/cover/300/ke5441.jpg?1690180735338",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 12,
+      "title": "뉴필로소퍼 vol.12 가족으로 살아간다는 것",
+      "output_filename": "newphilosopher_vol12.pdf",
+      "book_id": "ke5440",
+      "detail_url": "https://newphilosopher.co.kr/@ke5440",
+      "reader_url": "https://newphilosopher.co.kr/@ke5440/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5440/static/cover/300/ke5440.jpg?1690180621101",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 11,
+      "title": "뉴필로소퍼 vol.11 지구가 1.5℃ 더 더워지기 전에",
+      "output_filename": "newphilosopher_vol11.pdf",
+      "book_id": "ke5439",
+      "detail_url": "https://newphilosopher.co.kr/@ke5439",
+      "reader_url": "https://newphilosopher.co.kr/@ke5439/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5439/static/cover/300/ke5439.jpg?1690246103380",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 10,
+      "title": "뉴필로소퍼 vol.10 변화는 예고 없이 온다",
+      "output_filename": "newphilosopher_vol10.pdf",
+      "book_id": "ke5438",
+      "detail_url": "https://newphilosopher.co.kr/@ke5438",
+      "reader_url": "https://newphilosopher.co.kr/@ke5438/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5438/static/cover/300/ke5438.jpg?1690180396374",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 9,
+      "title": "뉴필로소퍼 vol.9 삶을 죽음에게 묻다",
+      "output_filename": "newphilosopher_vol09.pdf",
+      "book_id": "ke5437",
+      "detail_url": "https://newphilosopher.co.kr/@ke5437",
+      "reader_url": "https://newphilosopher.co.kr/@ke5437/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5437/static/cover/300/ke5437.jpg?1690180287220",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 8,
+      "title": "뉴필로소퍼 vol.8 균형 잡힌 삶을 산다는 것",
+      "output_filename": "newphilosopher_vol08.pdf",
+      "book_id": "ke5436",
+      "detail_url": "https://newphilosopher.co.kr/@ke5436",
+      "reader_url": "https://newphilosopher.co.kr/@ke5436/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5436/static/cover/300/ke5436.jpg?1690180170834",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 7,
+      "title": "뉴필로소퍼 vol.7 부동산이 삶을 지배하는 사회",
+      "output_filename": "newphilosopher_vol07.pdf",
+      "book_id": "ke5435",
+      "detail_url": "https://newphilosopher.co.kr/@ke5435",
+      "reader_url": "https://newphilosopher.co.kr/@ke5435/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5435/static/cover/300/ke5435.jpg?1690180069891",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 6,
+      "title": "뉴필로소퍼 vol.6 당신의 시간은 안녕하십니까?",
+      "output_filename": "newphilosopher_vol06.pdf",
+      "book_id": "ke5434",
+      "detail_url": "https://newphilosopher.co.kr/@ke5434",
+      "reader_url": "https://newphilosopher.co.kr/@ke5434/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5434/static/cover/300/ke5434.jpg?1690179983849",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 5,
+      "title": "뉴필로소퍼 vol.5 일상이 권력에게 묻다",
+      "output_filename": "newphilosopher_vol05.pdf",
+      "book_id": "ke5433",
+      "detail_url": "https://newphilosopher.co.kr/@ke5433",
+      "reader_url": "https://newphilosopher.co.kr/@ke5433/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5433/static/cover/300/ke5433.jpg?1690179895783",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 4,
+      "title": "뉴필로소퍼 vol.4 워라밸의 시대, 잘 논다는 것",
+      "output_filename": "newphilosopher_vol04.pdf",
+      "book_id": "ke5432",
+      "detail_url": "https://newphilosopher.co.kr/@ke5432",
+      "reader_url": "https://newphilosopher.co.kr/@ke5432/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5432/static/cover/300/ke5432.jpg?1690246198265",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 3,
+      "title": "뉴필로소퍼 vol.3 인생의 의미를 찾는다는 것",
+      "output_filename": "newphilosopher_vol03.pdf",
+      "book_id": "ke5431",
+      "detail_url": "https://newphilosopher.co.kr/@ke5431",
+      "reader_url": "https://newphilosopher.co.kr/@ke5431/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5431/static/cover/300/ke5431.jpg?1690179718555",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 2,
+      "title": "뉴필로소퍼 vol.2 상품화된 세계 속의 인간",
+      "output_filename": "newphilosopher_vol02.pdf",
+      "book_id": "ke5430",
+      "detail_url": "https://newphilosopher.co.kr/@ke5430",
+      "reader_url": "https://newphilosopher.co.kr/@ke5430/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5430/static/cover/300/ke5430.jpg?1700570649143",
+      "verification": "rule_derived",
+      "observed_total_pages": null
+    },
+    {
+      "volume": 1,
+      "title": "뉴필로소퍼 vol.1 너무 많은 접속의 시대",
+      "output_filename": "newphilosopher_vol01.pdf",
+      "book_id": "ke5429",
+      "detail_url": "https://newphilosopher.co.kr/@ke5429",
+      "reader_url": "https://newphilosopher.co.kr/@ke5429/cover",
+      "cover_image_url": "https://contents.buk.io/@ke5429/static/cover/300/ke5429.jpg?1690179534629",
+      "verification": "browser_verified",
+      "observed_total_pages": 168
+    }
+  ],
+  "sample_checks": [
+    {
+      "volume": 34,
+      "book_id": "kg9682",
+      "detail_url": "https://newphilosopher.co.kr/@kg9682?context=ca8403",
+      "opened_reader_url": "https://newphilosopher.co.kr/@kg9682/3?bookshelf=true",
+      "after_panel_close_url": "https://newphilosopher.co.kr/@kg9682/3",
+      "verified_reader_url": "https://newphilosopher.co.kr/@kg9682/cover",
+      "page_index": 1,
+      "total_pages": 180,
+      "loaded_cover_pixels": [
+        1772,
+        2412
+      ],
+      "title_matches": true
+    },
+    {
+      "volume": 33,
+      "book_id": "kg9147",
+      "detail_url": "https://newphilosopher.co.kr/@kg9147?context=ca8403",
+      "opened_reader_url": "https://newphilosopher.co.kr/@kg9147/cover",
+      "after_panel_close_url": "https://newphilosopher.co.kr/@kg9147/cover",
+      "verified_reader_url": "https://newphilosopher.co.kr/@kg9147/cover",
+      "page_index": 1,
+      "total_pages": 188,
+      "loaded_cover_pixels": [
+        1772,
+        2412
+      ],
+      "title_matches": true
+    },
+    {
+      "volume": 1,
+      "book_id": "ke5429",
+      "detail_url": "https://newphilosopher.co.kr/@ke5429?context=ca8403",
+      "opened_reader_url": "https://newphilosopher.co.kr/@ke5429/cover",
+      "after_panel_close_url": "https://newphilosopher.co.kr/@ke5429/cover",
+      "verified_reader_url": "https://newphilosopher.co.kr/@ke5429/cover",
+      "page_index": 1,
+      "total_pages": 168,
+      "loaded_cover_pixels": [
+        1418,
+        1930
+      ],
+      "title_matches": true
+    }
+  ],
+  "verification_scope": "3 sampled reader covers verified in the current Chrome session; 32 other URLs derived from observed catalog IDs. Full-book capture was not performed."
+}

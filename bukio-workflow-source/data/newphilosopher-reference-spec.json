@@ -1,0 +1,65 @@
+{
+  "source_filename": "newphilosopher_vol35.pdf",
+  "pages": 180,
+  "file_bytes": 115365248,
+  "page_boxes_points": [
+    {
+      "box": [
+        0.0,
+        0.0,
+        634.56,
+        863.76
+      ],
+      "pages": 180
+    }
+  ],
+  "embedded_image_pixels": [
+    {
+      "pixels": [
+        2644,
+        3599
+      ],
+      "count": 180
+    }
+  ],
+  "effective_dpi_from_image_placement": [
+    {
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "count": 180
+    }
+  ],
+  "page_mm": [
+    223.858667,
+    304.715333
+  ],
+  "all_images_fill_page": true,
+  "integer_scale_options_same_physical_size": [
+    {
+      "scale": 1,
+      "pixels": [
+        2644,
+        3599
+      ],
+      "dpi": 300
+    },
+    {
+      "scale": 2,
+      "pixels": [
+        5288,
+        7198
+      ],
+      "dpi": 600
+    },
+    {
+      "scale": 3,
+      "pixels": [
+        7932,
+        10797
+      ],
+      "dpi": 900
+    }
+  ]
+}

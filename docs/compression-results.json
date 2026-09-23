@@ -1,0 +1,370 @@
+{
+  "completed": 35,
+  "total_pages": 6028,
+  "original_bytes": 11951943493,
+  "compressed_bytes": 3881174482,
+  "elapsed_seconds": 341.22,
+  "settings": {
+    "dpi": 300,
+    "pixels": [
+      2650,
+      3600
+    ],
+    "quality": 85,
+    "optimize": true,
+    "subsampling": "4:2:0",
+    "suffix": "_sm"
+  },
+  "books": [
+    {
+      "volume": 1,
+      "pages": 168,
+      "source": "newphilosopher_vol01.pdf",
+      "output": "newphilosopher_vol01_sm.pdf",
+      "source_bytes": 334866273,
+      "output_bytes": 111643560,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 2,
+      "pages": 172,
+      "source": "newphilosopher_vol02.pdf",
+      "output": "newphilosopher_vol02_sm.pdf",
+      "source_bytes": 294834089,
+      "output_bytes": 97665128,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 3,
+      "pages": 192,
+      "source": "newphilosopher_vol03.pdf",
+      "output": "newphilosopher_vol03_sm.pdf",
+      "source_bytes": 339899013,
+      "output_bytes": 114218484,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 4,
+      "pages": 176,
+      "source": "newphilosopher_vol04.pdf",
+      "output": "newphilosopher_vol04_sm.pdf",
+      "source_bytes": 329586348,
+      "output_bytes": 109193681,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 5,
+      "pages": 168,
+      "source": "newphilosopher_vol05.pdf",
+      "output": "newphilosopher_vol05_sm.pdf",
+      "source_bytes": 312175135,
+      "output_bytes": 102285159,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 6,
+      "pages": 176,
+      "source": "newphilosopher_vol06.pdf",
+      "output": "newphilosopher_vol06_sm.pdf",
+      "source_bytes": 327488889,
+      "output_bytes": 107492191,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 7,
+      "pages": 168,
+      "source": "newphilosopher_vol07.pdf",
+      "output": "newphilosopher_vol07_sm.pdf",
+      "source_bytes": 323776116,
+      "output_bytes": 105298366,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 8,
+      "pages": 156,
+      "source": "newphilosopher_vol08.pdf",
+      "output": "newphilosopher_vol08_sm.pdf",
+      "source_bytes": 280798278,
+      "output_bytes": 93215801,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 9,
+      "pages": 160,
+      "source": "newphilosopher_vol09.pdf",
+      "output": "newphilosopher_vol09_sm.pdf",
+      "source_bytes": 314251383,
+      "output_bytes": 104884040,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 10,
+      "pages": 156,
+      "source": "newphilosopher_vol10.pdf",
+      "output": "newphilosopher_vol10_sm.pdf",
+      "source_bytes": 291533892,
+      "output_bytes": 96375548,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 11,
+      "pages": 164,
+      "source": "newphilosopher_vol11.pdf",
+      "output": "newphilosopher_vol11_sm.pdf",
+      "source_bytes": 336226661,
+      "output_bytes": 109776257,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 12,
+      "pages": 164,
+      "source": "newphilosopher_vol12.pdf",
+      "output": "newphilosopher_vol12_sm.pdf",
+      "source_bytes": 328265848,
+      "output_bytes": 107525216,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 13,
+      "pages": 160,
+      "source": "newphilosopher_vol13.pdf",
+      "output": "newphilosopher_vol13_sm.pdf",
+      "source_bytes": 347401968,
+      "output_bytes": 114966268,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 14,
+      "pages": 164,
+      "source": "newphilosopher_vol14.pdf",
+      "output": "newphilosopher_vol14_sm.pdf",
+      "source_bytes": 328779149,
+      "output_bytes": 108441312,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 15,
+      "pages": 168,
+      "source": "newphilosopher_vol15.pdf",
+      "output": "newphilosopher_vol15_sm.pdf",
+      "source_bytes": 343681900,
+      "output_bytes": 113339473,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 16,
+      "pages": 164,
+      "source": "newphilosopher_vol16.pdf",
+      "output": "newphilosopher_vol16_sm.pdf",
+      "source_bytes": 341189782,
+      "output_bytes": 111732784,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 17,
+      "pages": 172,
+      "source": "newphilosopher_vol17.pdf",
+      "output": "newphilosopher_vol17_sm.pdf",
+      "source_bytes": 324308014,
+      "output_bytes": 107670698,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 18,
+      "pages": 164,
+      "source": "newphilosopher_vol18.pdf",
+      "output": "newphilosopher_vol18_sm.pdf",
+      "source_bytes": 299033864,
+      "output_bytes": 99083351,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 19,
+      "pages": 164,
+      "source": "newphilosopher_vol19.pdf",
+      "output": "newphilosopher_vol19_sm.pdf",
+      "source_bytes": 332125490,
+      "output_bytes": 109338790,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 20,
+      "pages": 168,
+      "source": "newphilosopher_vol20.pdf",
+      "output": "newphilosopher_vol20_sm.pdf",
+      "source_bytes": 332616781,
+      "output_bytes": 110531104,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 21,
+      "pages": 164,
+      "source": "newphilosopher_vol21.pdf",
+      "output": "newphilosopher_vol21_sm.pdf",
+      "source_bytes": 327255809,
+      "output_bytes": 109449290,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 22,
+      "pages": 164,
+      "source": "newphilosopher_vol22.pdf",
+      "output": "newphilosopher_vol22_sm.pdf",
+      "source_bytes": 336992721,
+      "output_bytes": 110729241,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 23,
+      "pages": 184,
+      "source": "newphilosopher_vol23.pdf",
+      "output": "newphilosopher_vol23_sm.pdf",
+      "source_bytes": 324643435,
+      "output_bytes": 104591114,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 24,
+      "pages": 188,
+      "source": "newphilosopher_vol24.pdf",
+      "output": "newphilosopher_vol24_sm.pdf",
+      "source_bytes": 386286850,
+      "output_bytes": 125148007,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 25,
+      "pages": 180,
+      "source": "newphilosopher_vol25.pdf",
+      "output": "newphilosopher_vol25_sm.pdf",
+      "source_bytes": 374836882,
+      "output_bytes": 123468896,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 26,
+      "pages": 176,
+      "source": "newphilosopher_vol26.pdf",
+      "output": "newphilosopher_vol26_sm.pdf",
+      "source_bytes": 335577561,
+      "output_bytes": 108912325,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 27,
+      "pages": 180,
+      "source": "newphilosopher_vol27.pdf",
+      "output": "newphilosopher_vol27_sm.pdf",
+      "source_bytes": 385719290,
+      "output_bytes": 126079306,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 28,
+      "pages": 168,
+      "source": "newphilosopher_vol28.pdf",
+      "output": "newphilosopher_vol28_sm.pdf",
+      "source_bytes": 317081868,
+      "output_bytes": 103129487,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 29,
+      "pages": 184,
+      "source": "newphilosopher_vol29.pdf",
+      "output": "newphilosopher_vol29_sm.pdf",
+      "source_bytes": 387287211,
+      "output_bytes": 117982550,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 30,
+      "pages": 188,
+      "source": "newphilosopher_vol30.pdf",
+      "output": "newphilosopher_vol30_sm.pdf",
+      "source_bytes": 393335332,
+      "output_bytes": 122890645,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 31,
+      "pages": 180,
+      "source": "newphilosopher_vol31.pdf",
+      "output": "newphilosopher_vol31_sm.pdf",
+      "source_bytes": 421790886,
+      "output_bytes": 129208639,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 32,
+      "pages": 180,
+      "source": "newphilosopher_vol32.pdf",
+      "output": "newphilosopher_vol32_sm.pdf",
+      "source_bytes": 379498441,
+      "output_bytes": 118542695,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 33,
+      "pages": 188,
+      "source": "newphilosopher_vol33.pdf",
+      "output": "newphilosopher_vol33_sm.pdf",
+      "source_bytes": 377662344,
+      "output_bytes": 115552568,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 34,
+      "pages": 180,
+      "source": "newphilosopher_vol34.pdf",
+      "output": "newphilosopher_vol34_sm.pdf",
+      "source_bytes": 373465912,
+      "output_bytes": 116562315,
+      "original_unchanged": true,
+      "verified": true
+    },
+    {
+      "volume": 35,
+      "pages": 180,
+      "source": "newphilosopher_vol35.pdf",
+      "output": "newphilosopher_vol35_sm.pdf",
+      "source_bytes": 367670078,
+      "output_bytes": 114250193,
+      "original_unchanged": true,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+.playwright-mcp/
+**/.venv/
+**/__pycache__/
+**/work/
+**/tmp/
+**/captures/
+**/pdfs/
+**/output/
+*.pdf
+*.pdf.partial
+*.pyc
+.env
+.env.*
+*storage-state*.json
+*storage-session*.json
+/bukio-workflow-source.zip
