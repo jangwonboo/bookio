@@ -1,55 +1,32 @@
-# bookio
+# web2ebook
 
-사용자가 열람할 수 있는 buk.io·뉴필로소퍼 전자책을 화면 캡처로 PDF에 저장하고, 원본을 보존하면서 작은 PDF 사본을 만드는 도구와 Codex 스킬입니다.
+사용자가 열람할 수 있는 Kindle·Aladin·Bookio 등 웹 리더를 TXT·Markdown·HTML·EPUB 또는 화면 PDF로 저장하는 단일 Codex 스킬입니다. 설치·호출 이름은 `$web2ebook`입니다.
 
-## 이번 작업 결과
+## 출력 선택과 저장 설정
 
-- 뉴필로소퍼 1–35권, 6,028쪽 캡처·PDF 생성·검수 완료
-- 300dpi, 2650×3600px, JPEG Q85로 전권 압축
-- 원본 11.95GB → 별도 압축본 3.88GB, **67.53% 감소**
-- 원본 PDF 보존, 압축본 이름은 `newphilosopher_vol01_sm.pdf` 형식
+| 경로 | 저장된 기본값 |
+|---|---|
+| 텍스트·그림 추출 | 읽기 순서와 문단·제목·강조를 원본과 검수한 뒤 TXT·Markdown·HTML·EPUB 생성 |
+| Bookio PDF | 요청한 전권 또는 전호, 가변 본문 포함, 300dpi 원본과 JPEG Q85 `_sm` 사본 |
+| Kindle PDF | 현재 위치부터 10화면, 현재 창·배율·글꼴 유지, 200dpi와 3:4 사방 여백 |
+| Aladin·기타 화면 PDF | 실제 리더에서 범위와 화면 크기를 확인한 뒤 이미지 PDF 생성 |
 
-도서 본문·캡처 이미지·PDF·로그인 정보는 저장소와 스킬 패키지에 포함하지 않습니다. 실제 PDF는 작업 PC의 `bukio-workflow-source/pdfs/`에 있습니다.
+사용자의 명시적 범위·형식·DPI·파일명 지정이 저장된 기본값보다 우선합니다. Kindle 전권 요청은 10화면 기본값을 대체합니다. 최종 산출물은 작업 PC의 `web2ebook/output/<책이름>/`에 둡니다. [완성본 목록](docs/output-index.md)을 참고하세요. 도서 본문·캡처·인증 상태는 저장소와 스킬 패키지에 포함하지 않습니다.
 
-## 다른 세션에서 스킬 사용
+## 설치와 사용
 
-1. [`dist/bukio-pdf-capture-1.1.0.zip`](dist/bukio-pdf-capture-1.1.0.zip) 또는 [`.skill` 패키지](dist/bukio-pdf-capture-1.1.0.skill)를 받습니다. 둘은 동일한 ZIP 내용입니다.
-2. 내부의 `bukio-pdf-capture` 폴더를 대상 환경의 Codex skills 폴더(일반적으로 `~/.codex/skills/`)에 넣습니다.
-3. 새 Codex 세션에서 `$bukio-pdf-capture`를 호출합니다.
-
-기존 스킬이 있다면 먼저 비교·백업합니다. 자세한 내용은 [설치 안내](skills/bukio-pdf-capture/references/installation.md), 전송 무결성은 [SHA256SUMS](dist/SHA256SUMS.txt)를 참고하세요.
+[web2ebook 2.0.0 패키지](dist/web2ebook-2.0.0.skill)를 대상 환경의 Codex skills 폴더(보통 `~/.codex/skills/`)에 풀어 `web2ebook/SKILL.md`가 보이도록 합니다. 동일 내용의 [ZIP](dist/web2ebook-2.0.0.zip)과 [SHA-256](dist/web2ebook-2.0.0.sha256)도 있습니다. 새 세션에서 `$web2ebook`을 호출합니다. 기존 Bookio·Kindle 개별 스킬 대신 이 스킬에서 사이트별 경로를 선택합니다.
 
 ```text
-$bukio-pdf-capture 이 폴더의 캡처 PDF를 300dpi JPEG Q85로 압축해줘.
-원본은 보존하고 신규 파일에 _sm을 붙여줘.
+$web2ebook 현재 열린 Kindle 책을 현재 창 설정으로 10화면 PDF 캡처해줘.
+$web2ebook 로그인된 스켑틱 전권을 300dpi PDF와 Q85 _sm 사본으로 저장해줘.
+$web2ebook 현재 Aladin 책의 텍스트와 그림을 검수해 EPUB으로 만들어줘.
 ```
 
-## CLI로 PDF 압축
+스킬 원본은 [skills/web2ebook](skills/web2ebook/SKILL.md)에 있습니다. Bookio·Kindle의 화면 측정과 캡처 조건은 스킬의 각 사이트별 참고 문서에 있습니다. 브라우저 연결이 리더를 닫는 경우 일반 탭의 화면·입력 방식으로 진행하고, 그 방식에서 확인할 수 없는 DOM 상태는 주장하지 않습니다.
 
-Python 3.10 이상에서 작업용 가상환경을 만들고 `skills/bukio-pdf-capture/requirements.txt`를 설치합니다. 활성화한 가상환경의 Python으로 실행합니다.
+## 로컬 도구와 문서
 
-```text
-python skills/bukio-pdf-capture/scripts/compress_pdf.py --input-dir PATH/TO/PDFS --pattern "newphilosopher_vol*.pdf" --quality 85 --suffix _sm --jobs 2
-```
+작업용 가상환경에 [의존성](skills/web2ebook/requirements.txt)을 설치합니다. Bookio PDF 압축에는 `skills/web2ebook/scripts/compress_pdf.py`, Kindle 여백 PDF에는 `skills/web2ebook/scripts/build_kindle_pdf.py`, 검수된 Markdown의 EPUB 변환에는 `skills/web2ebook/scripts/build_ebook.py`를 사용합니다. PDF DPI는 캡처 픽셀과 용지 크기의 관계를 정하며 원본에 없던 세부를 만들지 않습니다.
 
-픽셀 수와 용지 크기를 유지합니다. `_sm` 파일은 입력에서 제외하고, 같은 이름의 출력이나 QA 폴더가 있으면 덮어쓰지 않고 중단합니다. 이 도구는 페이지 전체가 하나의 RGB JPEG인 캡처 PDF용입니다. 일반 문서·벡터 PDF를 자동으로 평탄화하지 않습니다.
-
-자세한 옵션과 재개 방법은 [압축 지침](skills/bukio-pdf-capture/references/compression.md)을 참고하세요. 최초 캡처 코어와 사용법은 [기존 워크플로](bukio-workflow-source/README.md)에 있습니다.
-
-## 구성과 검증
-
-- `skills/bukio-pdf-capture/`: 다른 세션에 설치 가능한 스킬 원본
-- `bukio-workflow-source/`: 기존 브라우저 캡처·이미지 정규화·PDF 조립 코드
-- `scripts/package_skill.py`: 명시된 8개 파일만 담는 재현 가능한 패키지 빌드
-- `tests/test_compression.py`: 원본 보존·중복 이미지·페이지 규격·덮어쓰기 방지 검사
-- [작업 기록](docs/2026-09-23-work-log.md): 캡처, 압축 비교, 전권 처리, 패키징 검증
-
-```text
-python tests/test_compression.py
-python tests/test_package.py
-node bukio-workflow-source/tests/test_capture_engine.cjs
-python bukio-workflow-source/tests/smoke_test.py --work-dir work/smoke-test
-python scripts/package_skill.py
-```
-
-브라우저 캡처에는 지원되는 브라우저 도구와 해당 브라우저의 사용자 로그인 세션이 필요합니다. 기존 PDF 압축은 브라우저나 로그인 없이 실행됩니다.
+기존 브라우저 캡처 소스는 [web2ebook](web2ebook/README.md)에 있습니다. 상세 기록은 [Bookio 워크플로](docs/bookio-workflow.md), [검증 기록](docs/bookio-validation.md), [작업 요약](docs/2026-09-24-web2ebook-summary.md)을 참고하세요. 스킬 패키지는 `python scripts/package_skill.py`로 재현하며, 회귀 검사는 `tests/`와 `web2ebook/tests/`에 남겨 둡니다.

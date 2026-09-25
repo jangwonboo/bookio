@@ -15,14 +15,14 @@ from pypdf import PdfReader
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
-from package_skill import FILES
+from package_skill import WEB2EBOOK_FILES
 
 
 class PackageTests(unittest.TestCase):
     def test_archive_and_isolated_execution(self):
-        archive=ROOT/'dist/bukio-pdf-capture-1.1.0.skill'
+        archive=ROOT/'dist/web2ebook-2.0.0.skill'
         self.assertEqual(archive.read_bytes(),archive.with_suffix('.zip').read_bytes())
-        expected={f'bukio-pdf-capture/{p}' for p in FILES}
+        expected={f'web2ebook/{p}' for p in WEB2EBOOK_FILES}
         with tempfile.TemporaryDirectory(prefix='bookio-skill-install-') as name:
             temporary=Path(name)
             with zipfile.ZipFile(archive) as z:
@@ -31,7 +31,7 @@ class PackageTests(unittest.TestCase):
                 for member in z.namelist():
                     self.assertEqual(z.read(member),(ROOT/'skills'/member).read_bytes())
                 z.extractall(temporary)
-            helper=temporary/'bukio-pdf-capture/scripts/compress_pdf.py'
+            helper=temporary/'web2ebook/scripts/compress_pdf.py'
             source=temporary/'sample.pdf'
             im=Image.new('RGB',(600,800),'#f0efe6')
             draw=ImageDraw.Draw(im)

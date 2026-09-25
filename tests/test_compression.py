@@ -15,7 +15,7 @@ from reportlab.lib.utils import ImageReader
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPTS = ROOT/'skills/bukio-pdf-capture/scripts'
+SCRIPTS = ROOT/'skills/web2ebook/scripts'
 sys.path.insert(0,str(SCRIPTS))
 import compress_pdf as compression
 

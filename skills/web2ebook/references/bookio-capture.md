@@ -6,6 +6,8 @@ Prefer `mcp__cua_repl` when it exposes the user's Chrome tab. Start with its doc
 
 If that connector is unavailable but a supported Playwright browser is available, use its documented page screenshot and viewport APIs in a separate browser session. Let the user log in there when needed; never copy cookies or credentials from another browser. A login in one browser does not imply a login in another. Initialize fresh runtime bindings each session. Save screenshot bytes through the supported local file interface, record progress after each page, and restore the viewport and close only temporary tabs created for the task.
 
+If browser attachment itself closes or destabilizes the user's reader, stop retrying the attachment. Operate the ordinary visible tab using desktop screenshots, input and accessibility where available. Measure the page rectangle on screen, keep the desktop visible and focused, and visually check page index, loaded text/background, transitions and overlays before each capture. This route cannot assert DOM image or text-layer readiness; document the reduced observability and use the same contiguous manifest and PDF QA. Do not open another reader session only to force browser control.
+
 The following selectors were observed on buk.io in September 2026. Inspect the current DOM before using them:
 
 - Page indicator: two `input[type="number"]` elements showed the same current index. Visible UI also showed the total page count. The cover was index 1, but a URL `/1` corresponded to index 2; **do not derive capture indices from URL suffixes**.

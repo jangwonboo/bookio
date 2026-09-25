@@ -1,0 +1,29 @@
+{
+  "capture": {
+    "default_screens": 10,
+    "start_at": "current_position",
+    "viewport": "preserve_current",
+    "zoom_and_device_pixel_ratio": "preserve_current",
+    "reader_font_and_layout": "preserve_current",
+    "crop": "renderer_only_without_controls",
+    "resize_images": false,
+    "restore_reading_position": true
+  },
+  "pdf": {
+    "dpi": 200,
+    "page_ratio": [3, 4],
+    "minimum_margin_pixels": 43.5,
+    "alignment": "center",
+    "recompress_jpeg": false,
+    "suffix": "_scribe_margins",
+    "overwrite": false
+  },
+  "last_verified_example_not_a_viewport_override": {
+    "viewport_css": [1014, 1263],
+    "device_pixel_ratio": 1.25,
+    "renderer_clip_css": [101, 60, 812, 1113],
+    "capture_pixels": [812, 1113],
+    "canvas_equivalent_pixels": [900, 1200],
+    "pdf_page_points": [324, 432]
+  }
+}

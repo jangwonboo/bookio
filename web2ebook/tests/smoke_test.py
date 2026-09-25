@@ -54,6 +54,19 @@ assert verification['page_points'] == [636, 864]
 assert verification['min_dpi'] == 300
 assert verification['uniform_page_boxes']
 
+# Kindle can explicitly request 200 dpi without changing the raster pixels.
+command('assemble_pdf.py', '--manifest', run/'manifest.json', '--output', run/'synthetic-200dpi.pdf',
+        '--qa-dir', run/'qa-200dpi', '--dpi', 200)
+lower_dpi = json.loads((run/'qa-200dpi/verification.json').read_text(encoding='utf-8'))
+assert lower_dpi['pixel_dimensions'] == [2650, 3600]
+assert lower_dpi['page_points'] == [954, 1296]
+assert lower_dpi['min_dpi'] == 200
+for invalid_dpi in ('0', '-1', 'nan', 'inf'):
+    invalid = command('assemble_pdf.py', '--manifest', run/'manifest.json',
+                      '--output', run/'invalid.pdf', '--qa-dir', run/'invalid-qa',
+                      '--dpi', invalid_dpi, fails=True)
+    assert 'dpi must be finite and positive' in invalid.stderr
+
 # Existing outputs must be protected.
 existing = command('assemble_pdf.py', '--manifest', run/'manifest.json', '--output', run/'synthetic.pdf',
                    '--qa-dir', run/'qa', fails=True)
@@ -73,6 +86,6 @@ padded['pages'][1]['file'] = padded['pages'][0]['file']
 duplicates = command('assemble_pdf.py', '--manifest', run/'duplicate-manifest.json',
                      '--output', run/'duplicate.pdf', '--qa-dir', run/'duplicate-qa', fails=True)
 assert 'Identical page images need visual review' in duplicates.stderr
-print(json.dumps({'status': 'PASS', 'pages': 2, 'pixels': [2650, 3600], 'dpi': 300,
-                  'guards': ['existing_output', 'missing_pages', 'duplicate_images'],
+print(json.dumps({'status': 'PASS', 'pages': 2, 'pixels': [2650, 3600], 'dpi': [300, 200],
+                  'guards': ['invalid_dpi', 'existing_output', 'missing_pages', 'duplicate_images'],
                   'test_directory': str(run)}))

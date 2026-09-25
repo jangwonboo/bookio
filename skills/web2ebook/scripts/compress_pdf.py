@@ -14,7 +14,7 @@ import time
 from PIL import Image
 from pypdf import PdfReader, PdfWriter
 from pypdf.generic import ContentStream, NameObject
-from assemble_pdf import render_qa
+from assemble_bookio_pdf import render_qa
 
 
 def require(condition, message):

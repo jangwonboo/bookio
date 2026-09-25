@@ -13,4 +13,4 @@
 .env.*
 *storage-state*.json
 *storage-session*.json
-/bukio-workflow-source.zip
+/web2ebook.zip

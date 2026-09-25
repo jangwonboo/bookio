@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Reader · EPUB / PDF"
+  short_description: "Kindle·Aladin·Bookio의 텍스트 EPUB 또는 화면 PDF 생성"
+  default_prompt: "$web2ebook 현재 웹 리더의 읽을 수 있는 범위를 확인하고, 텍스트·Markdown·EPUB 또는 화면 캡처 PDF 중 원하는 형식으로 저장해 주세요."

@@ -122,7 +122,7 @@ def main():
     parser.add_argument('--dpi', type=float, default=300)
     parser.add_argument('--allow-duplicate-pages', default='', help='Comma-separated visually reviewed indices')
     args = parser.parse_args()
-    require(math.isfinite(args.dpi) and args.dpi >= 300, 'dpi must be finite and at least 300')
+    require(math.isfinite(args.dpi) and args.dpi > 0, 'dpi must be finite and positive')
     require(not args.output.exists(), 'Output already exists; choose a new filename to preserve the previous PDF')
     allowed = {int(v.strip()) for v in args.allow_duplicate_pages.split(',') if v.strip()}
     data, paths, duplicates = load_captures(args.manifest.resolve(), allowed)

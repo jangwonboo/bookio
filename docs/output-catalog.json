@@ -1,0 +1,833 @@
+﻿{
+    "organized_at":  "2026-09-24T21:22:16",
+    "full_pdf_count":  165,
+    "books":  83,
+    "total_bytes":  34428212640,
+    "files":  [
+                  {
+                      "book":  "switch",
+                      "path":  "switch/kindle_switch_full_scribe_margins.pdf",
+                      "bytes":  69217142
+                  },
+                  {
+                      "book":  "newphilosopher_vol01",
+                      "path":  "newphilosopher_vol01/newphilosopher_vol01.pdf",
+                      "bytes":  334866273
+                  },
+                  {
+                      "book":  "newphilosopher_vol01",
+                      "path":  "newphilosopher_vol01/newphilosopher_vol01_sm.pdf",
+                      "bytes":  111643560
+                  },
+                  {
+                      "book":  "newphilosopher_vol02",
+                      "path":  "newphilosopher_vol02/newphilosopher_vol02.pdf",
+                      "bytes":  294834089
+                  },
+                  {
+                      "book":  "newphilosopher_vol02",
+                      "path":  "newphilosopher_vol02/newphilosopher_vol02_sm.pdf",
+                      "bytes":  97665128
+                  },
+                  {
+                      "book":  "newphilosopher_vol03",
+                      "path":  "newphilosopher_vol03/newphilosopher_vol03.pdf",
+                      "bytes":  339899013
+                  },
+                  {
+                      "book":  "newphilosopher_vol03",
+                      "path":  "newphilosopher_vol03/newphilosopher_vol03_sm.pdf",
+                      "bytes":  114218484
+                  },
+                  {
+                      "book":  "newphilosopher_vol04",
+                      "path":  "newphilosopher_vol04/newphilosopher_vol04.pdf",
+                      "bytes":  329586348
+                  },
+                  {
+                      "book":  "newphilosopher_vol04",
+                      "path":  "newphilosopher_vol04/newphilosopher_vol04_sm.pdf",
+                      "bytes":  109193681
+                  },
+                  {
+                      "book":  "newphilosopher_vol05",
+                      "path":  "newphilosopher_vol05/newphilosopher_vol05.pdf",
+                      "bytes":  312175135
+                  },
+                  {
+                      "book":  "newphilosopher_vol05",
+                      "path":  "newphilosopher_vol05/newphilosopher_vol05_sm.pdf",
+                      "bytes":  102285159
+                  },
+                  {
+                      "book":  "newphilosopher_vol06",
+                      "path":  "newphilosopher_vol06/newphilosopher_vol06.pdf",
+                      "bytes":  327488889
+                  },
+                  {
+                      "book":  "newphilosopher_vol06",
+                      "path":  "newphilosopher_vol06/newphilosopher_vol06_sm.pdf",
+                      "bytes":  107492191
+                  },
+                  {
+                      "book":  "newphilosopher_vol07",
+                      "path":  "newphilosopher_vol07/newphilosopher_vol07.pdf",
+                      "bytes":  323776116
+                  },
+                  {
+                      "book":  "newphilosopher_vol07",
+                      "path":  "newphilosopher_vol07/newphilosopher_vol07_sm.pdf",
+                      "bytes":  105298366
+                  },
+                  {
+                      "book":  "newphilosopher_vol08",
+                      "path":  "newphilosopher_vol08/newphilosopher_vol08.pdf",
+                      "bytes":  280798278
+                  },
+                  {
+                      "book":  "newphilosopher_vol08",
+                      "path":  "newphilosopher_vol08/newphilosopher_vol08_sm.pdf",
+                      "bytes":  93215801
+                  },
+                  {
+                      "book":  "newphilosopher_vol09",
+                      "path":  "newphilosopher_vol09/newphilosopher_vol09.pdf",
+                      "bytes":  314251383
+                  },
+                  {
+                      "book":  "newphilosopher_vol09",
+                      "path":  "newphilosopher_vol09/newphilosopher_vol09_sm.pdf",
+                      "bytes":  104884040
+                  },
+                  {
+                      "book":  "newphilosopher_vol10",
+                      "path":  "newphilosopher_vol10/newphilosopher_vol10.pdf",
+                      "bytes":  291533892
+                  },
+                  {
+                      "book":  "newphilosopher_vol10",
+                      "path":  "newphilosopher_vol10/newphilosopher_vol10_sm.pdf",
+                      "bytes":  96375548
+                  },
+                  {
+                      "book":  "newphilosopher_vol11",
+                      "path":  "newphilosopher_vol11/newphilosopher_vol11.pdf",
+                      "bytes":  336226661
+                  },
+                  {
+                      "book":  "newphilosopher_vol11",
+                      "path":  "newphilosopher_vol11/newphilosopher_vol11_sm.pdf",
+                      "bytes":  109776257
+                  },
+                  {
+                      "book":  "newphilosopher_vol12",
+                      "path":  "newphilosopher_vol12/newphilosopher_vol12.pdf",
+                      "bytes":  328265848
+                  },
+                  {
+                      "book":  "newphilosopher_vol12",
+                      "path":  "newphilosopher_vol12/newphilosopher_vol12_sm.pdf",
+                      "bytes":  107525216
+                  },
+                  {
+                      "book":  "newphilosopher_vol13",
+                      "path":  "newphilosopher_vol13/newphilosopher_vol13.pdf",
+                      "bytes":  347401968
+                  },
+                  {
+                      "book":  "newphilosopher_vol13",
+                      "path":  "newphilosopher_vol13/newphilosopher_vol13_sm.pdf",
+                      "bytes":  114966268
+                  },
+                  {
+                      "book":  "newphilosopher_vol14",
+                      "path":  "newphilosopher_vol14/newphilosopher_vol14.pdf",
+                      "bytes":  328779149
+                  },
+                  {
+                      "book":  "newphilosopher_vol14",
+                      "path":  "newphilosopher_vol14/newphilosopher_vol14_sm.pdf",
+                      "bytes":  108441312
+                  },
+                  {
+                      "book":  "newphilosopher_vol15",
+                      "path":  "newphilosopher_vol15/newphilosopher_vol15.pdf",
+                      "bytes":  343681900
+                  },
+                  {
+                      "book":  "newphilosopher_vol15",
+                      "path":  "newphilosopher_vol15/newphilosopher_vol15_sm.pdf",
+                      "bytes":  113339473
+                  },
+                  {
+                      "book":  "newphilosopher_vol16",
+                      "path":  "newphilosopher_vol16/newphilosopher_vol16.pdf",
+                      "bytes":  341189782
+                  },
+                  {
+                      "book":  "newphilosopher_vol16",
+                      "path":  "newphilosopher_vol16/newphilosopher_vol16_sm.pdf",
+                      "bytes":  111732784
+                  },
+                  {
+                      "book":  "newphilosopher_vol17",
+                      "path":  "newphilosopher_vol17/newphilosopher_vol17.pdf",
+                      "bytes":  324308014
+                  },
+                  {
+                      "book":  "newphilosopher_vol17",
+                      "path":  "newphilosopher_vol17/newphilosopher_vol17_sm.pdf",
+                      "bytes":  107670698
+                  },
+                  {
+                      "book":  "newphilosopher_vol18",
+                      "path":  "newphilosopher_vol18/newphilosopher_vol18.pdf",
+                      "bytes":  299033864
+                  },
+                  {
+                      "book":  "newphilosopher_vol18",
+                      "path":  "newphilosopher_vol18/newphilosopher_vol18_sm.pdf",
+                      "bytes":  99083351
+                  },
+                  {
+                      "book":  "newphilosopher_vol19",
+                      "path":  "newphilosopher_vol19/newphilosopher_vol19.pdf",
+                      "bytes":  332125490
+                  },
+                  {
+                      "book":  "newphilosopher_vol19",
+                      "path":  "newphilosopher_vol19/newphilosopher_vol19_sm.pdf",
+                      "bytes":  109338790
+                  },
+                  {
+                      "book":  "newphilosopher_vol20",
+                      "path":  "newphilosopher_vol20/newphilosopher_vol20.pdf",
+                      "bytes":  332616781
+                  },
+                  {
+                      "book":  "newphilosopher_vol20",
+                      "path":  "newphilosopher_vol20/newphilosopher_vol20_sm.pdf",
+                      "bytes":  110531104
+                  },
+                  {
+                      "book":  "newphilosopher_vol21",
+                      "path":  "newphilosopher_vol21/newphilosopher_vol21.pdf",
+                      "bytes":  327255809
+                  },
+                  {
+                      "book":  "newphilosopher_vol21",
+                      "path":  "newphilosopher_vol21/newphilosopher_vol21_sm.pdf",
+                      "bytes":  109449290
+                  },
+                  {
+                      "book":  "newphilosopher_vol22",
+                      "path":  "newphilosopher_vol22/newphilosopher_vol22.pdf",
+                      "bytes":  336992721
+                  },
+                  {
+                      "book":  "newphilosopher_vol22",
+                      "path":  "newphilosopher_vol22/newphilosopher_vol22_sm.pdf",
+                      "bytes":  110729241
+                  },
+                  {
+                      "book":  "newphilosopher_vol23",
+                      "path":  "newphilosopher_vol23/newphilosopher_vol23.pdf",
+                      "bytes":  324643435
+                  },
+                  {
+                      "book":  "newphilosopher_vol23",
+                      "path":  "newphilosopher_vol23/newphilosopher_vol23_sm.pdf",
+                      "bytes":  104591114
+                  },
+                  {
+                      "book":  "newphilosopher_vol24",
+                      "path":  "newphilosopher_vol24/newphilosopher_vol24.pdf",
+                      "bytes":  386286850
+                  },
+                  {
+                      "book":  "newphilosopher_vol24",
+                      "path":  "newphilosopher_vol24/newphilosopher_vol24_sm.pdf",
+                      "bytes":  125148007
+                  },
+                  {
+                      "book":  "newphilosopher_vol25",
+                      "path":  "newphilosopher_vol25/newphilosopher_vol25.pdf",
+                      "bytes":  374836882
+                  },
+                  {
+                      "book":  "newphilosopher_vol25",
+                      "path":  "newphilosopher_vol25/newphilosopher_vol25_sm.pdf",
+                      "bytes":  123468896
+                  },
+                  {
+                      "book":  "newphilosopher_vol26",
+                      "path":  "newphilosopher_vol26/newphilosopher_vol26.pdf",
+                      "bytes":  335577561
+                  },
+                  {
+                      "book":  "newphilosopher_vol26",
+                      "path":  "newphilosopher_vol26/newphilosopher_vol26_sm.pdf",
+                      "bytes":  108912325
+                  },
+                  {
+                      "book":  "newphilosopher_vol27",
+                      "path":  "newphilosopher_vol27/newphilosopher_vol27.pdf",
+                      "bytes":  385719290
+                  },
+                  {
+                      "book":  "newphilosopher_vol27",
+                      "path":  "newphilosopher_vol27/newphilosopher_vol27_sm.pdf",
+                      "bytes":  126079306
+                  },
+                  {
+                      "book":  "newphilosopher_vol28",
+                      "path":  "newphilosopher_vol28/newphilosopher_vol28.pdf",
+                      "bytes":  317081868
+                  },
+                  {
+                      "book":  "newphilosopher_vol28",
+                      "path":  "newphilosopher_vol28/newphilosopher_vol28_sm.pdf",
+                      "bytes":  103129487
+                  },
+                  {
+                      "book":  "newphilosopher_vol29",
+                      "path":  "newphilosopher_vol29/newphilosopher_vol29.pdf",
+                      "bytes":  387287211
+                  },
+                  {
+                      "book":  "newphilosopher_vol29",
+                      "path":  "newphilosopher_vol29/newphilosopher_vol29_sm.pdf",
+                      "bytes":  117982550
+                  },
+                  {
+                      "book":  "newphilosopher_vol30",
+                      "path":  "newphilosopher_vol30/newphilosopher_vol30.pdf",
+                      "bytes":  393335332
+                  },
+                  {
+                      "book":  "newphilosopher_vol30",
+                      "path":  "newphilosopher_vol30/newphilosopher_vol30_sm.pdf",
+                      "bytes":  122890645
+                  },
+                  {
+                      "book":  "newphilosopher_vol31",
+                      "path":  "newphilosopher_vol31/newphilosopher_vol31.pdf",
+                      "bytes":  421790886
+                  },
+                  {
+                      "book":  "newphilosopher_vol31",
+                      "path":  "newphilosopher_vol31/newphilosopher_vol31_sm.pdf",
+                      "bytes":  129208639
+                  },
+                  {
+                      "book":  "newphilosopher_vol32",
+                      "path":  "newphilosopher_vol32/newphilosopher_vol32.pdf",
+                      "bytes":  379498441
+                  },
+                  {
+                      "book":  "newphilosopher_vol32",
+                      "path":  "newphilosopher_vol32/newphilosopher_vol32_sm.pdf",
+                      "bytes":  118542695
+                  },
+                  {
+                      "book":  "newphilosopher_vol33",
+                      "path":  "newphilosopher_vol33/newphilosopher_vol33.pdf",
+                      "bytes":  377662344
+                  },
+                  {
+                      "book":  "newphilosopher_vol33",
+                      "path":  "newphilosopher_vol33/newphilosopher_vol33_sm.pdf",
+                      "bytes":  115552568
+                  },
+                  {
+                      "book":  "newphilosopher_vol34",
+                      "path":  "newphilosopher_vol34/newphilosopher_vol34.pdf",
+                      "bytes":  373465912
+                  },
+                  {
+                      "book":  "newphilosopher_vol34",
+                      "path":  "newphilosopher_vol34/newphilosopher_vol34_sm.pdf",
+                      "bytes":  116562315
+                  },
+                  {
+                      "book":  "newphilosopher_vol35",
+                      "path":  "newphilosopher_vol35/newphilosopher_vol35.pdf",
+                      "bytes":  367670078
+                  },
+                  {
+                      "book":  "newphilosopher_vol35",
+                      "path":  "newphilosopher_vol35/newphilosopher_vol35_sm.pdf",
+                      "bytes":  114250193
+                  },
+                  {
+                      "book":  "skeptic_vol01",
+                      "path":  "skeptic_vol01/skeptic_vol01.pdf",
+                      "bytes":  258689927
+                  },
+                  {
+                      "book":  "skeptic_vol01",
+                      "path":  "skeptic_vol01/skeptic_vol01_sm.pdf",
+                      "bytes":  99166143
+                  },
+                  {
+                      "book":  "skeptic_vol02",
+                      "path":  "skeptic_vol02/skeptic_vol02.pdf",
+                      "bytes":  193740663
+                  },
+                  {
+                      "book":  "skeptic_vol02",
+                      "path":  "skeptic_vol02/skeptic_vol02_sm.pdf",
+                      "bytes":  92577424
+                  },
+                  {
+                      "book":  "skeptic_vol03",
+                      "path":  "skeptic_vol03/skeptic_vol03.pdf",
+                      "bytes":  196932119
+                  },
+                  {
+                      "book":  "skeptic_vol03",
+                      "path":  "skeptic_vol03/skeptic_vol03_sm.pdf",
+                      "bytes":  93947359
+                  },
+                  {
+                      "book":  "skeptic_vol04",
+                      "path":  "skeptic_vol04/skeptic_vol04.pdf",
+                      "bytes":  205739511
+                  },
+                  {
+                      "book":  "skeptic_vol04",
+                      "path":  "skeptic_vol04/skeptic_vol04_sm.pdf",
+                      "bytes":  96845641
+                  },
+                  {
+                      "book":  "skeptic_vol05",
+                      "path":  "skeptic_vol05/skeptic_vol05.pdf",
+                      "bytes":  167579933
+                  },
+                  {
+                      "book":  "skeptic_vol05",
+                      "path":  "skeptic_vol05/skeptic_vol05_sm.pdf",
+                      "bytes":  79633753
+                  },
+                  {
+                      "book":  "skeptic_vol06",
+                      "path":  "skeptic_vol06/skeptic_vol06.pdf",
+                      "bytes":  180511612
+                  },
+                  {
+                      "book":  "skeptic_vol06",
+                      "path":  "skeptic_vol06/skeptic_vol06_sm.pdf",
+                      "bytes":  84699476
+                  },
+                  {
+                      "book":  "skeptic_vol07",
+                      "path":  "skeptic_vol07/skeptic_vol07.pdf",
+                      "bytes":  175956129
+                  },
+                  {
+                      "book":  "skeptic_vol07",
+                      "path":  "skeptic_vol07/skeptic_vol07_sm.pdf",
+                      "bytes":  83872652
+                  },
+                  {
+                      "book":  "skeptic_vol08",
+                      "path":  "skeptic_vol08/skeptic_vol08.pdf",
+                      "bytes":  162243359
+                  },
+                  {
+                      "book":  "skeptic_vol08",
+                      "path":  "skeptic_vol08/skeptic_vol08_sm.pdf",
+                      "bytes":  77695369
+                  },
+                  {
+                      "book":  "skeptic_vol09",
+                      "path":  "skeptic_vol09/skeptic_vol09.pdf",
+                      "bytes":  188752931
+                  },
+                  {
+                      "book":  "skeptic_vol09",
+                      "path":  "skeptic_vol09/skeptic_vol09_sm.pdf",
+                      "bytes":  89828057
+                  },
+                  {
+                      "book":  "skeptic_vol10",
+                      "path":  "skeptic_vol10/skeptic_vol10.pdf",
+                      "bytes":  168426238
+                  },
+                  {
+                      "book":  "skeptic_vol10",
+                      "path":  "skeptic_vol10/skeptic_vol10_sm.pdf",
+                      "bytes":  80096539
+                  },
+                  {
+                      "book":  "skeptic_vol11",
+                      "path":  "skeptic_vol11/skeptic_vol11.pdf",
+                      "bytes":  166987841
+                  },
+                  {
+                      "book":  "skeptic_vol11",
+                      "path":  "skeptic_vol11/skeptic_vol11_sm.pdf",
+                      "bytes":  79296185
+                  },
+                  {
+                      "book":  "skeptic_vol12",
+                      "path":  "skeptic_vol12/skeptic_vol12.pdf",
+                      "bytes":  167920611
+                  },
+                  {
+                      "book":  "skeptic_vol12",
+                      "path":  "skeptic_vol12/skeptic_vol12_sm.pdf",
+                      "bytes":  79952979
+                  },
+                  {
+                      "book":  "skeptic_vol13",
+                      "path":  "skeptic_vol13/skeptic_vol13.pdf",
+                      "bytes":  177667479
+                  },
+                  {
+                      "book":  "skeptic_vol13",
+                      "path":  "skeptic_vol13/skeptic_vol13_sm.pdf",
+                      "bytes":  84240796
+                  },
+                  {
+                      "book":  "skeptic_vol14",
+                      "path":  "skeptic_vol14/skeptic_vol14.pdf",
+                      "bytes":  162926989
+                  },
+                  {
+                      "book":  "skeptic_vol14",
+                      "path":  "skeptic_vol14/skeptic_vol14_sm.pdf",
+                      "bytes":  77523264
+                  },
+                  {
+                      "book":  "skeptic_vol15",
+                      "path":  "skeptic_vol15/skeptic_vol15.pdf",
+                      "bytes":  158939516
+                  },
+                  {
+                      "book":  "skeptic_vol15",
+                      "path":  "skeptic_vol15/skeptic_vol15_sm.pdf",
+                      "bytes":  75128097
+                  },
+                  {
+                      "book":  "skeptic_vol16",
+                      "path":  "skeptic_vol16/skeptic_vol16.pdf",
+                      "bytes":  160687713
+                  },
+                  {
+                      "book":  "skeptic_vol16",
+                      "path":  "skeptic_vol16/skeptic_vol16_sm.pdf",
+                      "bytes":  76639179
+                  },
+                  {
+                      "book":  "skeptic_vol17",
+                      "path":  "skeptic_vol17/skeptic_vol17.pdf",
+                      "bytes":  164857911
+                  },
+                  {
+                      "book":  "skeptic_vol17",
+                      "path":  "skeptic_vol17/skeptic_vol17_sm.pdf",
+                      "bytes":  78172104
+                  },
+                  {
+                      "book":  "skeptic_vol18",
+                      "path":  "skeptic_vol18/skeptic_vol18.pdf",
+                      "bytes":  166026727
+                  },
+                  {
+                      "book":  "skeptic_vol18",
+                      "path":  "skeptic_vol18/skeptic_vol18_sm.pdf",
+                      "bytes":  78129165
+                  },
+                  {
+                      "book":  "skeptic_vol19",
+                      "path":  "skeptic_vol19/skeptic_vol19.pdf",
+                      "bytes":  164447717
+                  },
+                  {
+                      "book":  "skeptic_vol19",
+                      "path":  "skeptic_vol19/skeptic_vol19_sm.pdf",
+                      "bytes":  77405301
+                  },
+                  {
+                      "book":  "skeptic_vol20",
+                      "path":  "skeptic_vol20/skeptic_vol20.pdf",
+                      "bytes":  164292913
+                  },
+                  {
+                      "book":  "skeptic_vol20",
+                      "path":  "skeptic_vol20/skeptic_vol20_sm.pdf",
+                      "bytes":  77034679
+                  },
+                  {
+                      "book":  "skeptic_vol21",
+                      "path":  "skeptic_vol21/skeptic_vol21.pdf",
+                      "bytes":  182205958
+                  },
+                  {
+                      "book":  "skeptic_vol21",
+                      "path":  "skeptic_vol21/skeptic_vol21_sm.pdf",
+                      "bytes":  85708274
+                  },
+                  {
+                      "book":  "skeptic_vol22",
+                      "path":  "skeptic_vol22/skeptic_vol22.pdf",
+                      "bytes":  165341743
+                  },
+                  {
+                      "book":  "skeptic_vol22",
+                      "path":  "skeptic_vol22/skeptic_vol22_sm.pdf",
+                      "bytes":  77939593
+                  },
+                  {
+                      "book":  "skeptic_vol23",
+                      "path":  "skeptic_vol23/skeptic_vol23.pdf",
+                      "bytes":  391149141
+                  },
+                  {
+                      "book":  "skeptic_vol23",
+                      "path":  "skeptic_vol23/skeptic_vol23_sm.pdf",
+                      "bytes":  138604342
+                  },
+                  {
+                      "book":  "skeptic_vol24",
+                      "path":  "skeptic_vol24/skeptic_vol24.pdf",
+                      "bytes":  419186234
+                  },
+                  {
+                      "book":  "skeptic_vol24",
+                      "path":  "skeptic_vol24/skeptic_vol24_sm.pdf",
+                      "bytes":  149233120
+                  },
+                  {
+                      "book":  "skeptic_vol25",
+                      "path":  "skeptic_vol25/skeptic_vol25.pdf",
+                      "bytes":  426884058
+                  },
+                  {
+                      "book":  "skeptic_vol25",
+                      "path":  "skeptic_vol25/skeptic_vol25_sm.pdf",
+                      "bytes":  149609312
+                  },
+                  {
+                      "book":  "skeptic_vol26",
+                      "path":  "skeptic_vol26/skeptic_vol26.pdf",
+                      "bytes":  391868526
+                  },
+                  {
+                      "book":  "skeptic_vol26",
+                      "path":  "skeptic_vol26/skeptic_vol26_sm.pdf",
+                      "bytes":  136481486
+                  },
+                  {
+                      "book":  "skeptic_vol27",
+                      "path":  "skeptic_vol27/skeptic_vol27.pdf",
+                      "bytes":  406034496
+                  },
+                  {
+                      "book":  "skeptic_vol27",
+                      "path":  "skeptic_vol27/skeptic_vol27_sm.pdf",
+                      "bytes":  141916927
+                  },
+                  {
+                      "book":  "skeptic_vol28",
+                      "path":  "skeptic_vol28/skeptic_vol28.pdf",
+                      "bytes":  405249382
+                  },
+                  {
+                      "book":  "skeptic_vol28",
+                      "path":  "skeptic_vol28/skeptic_vol28_sm.pdf",
+                      "bytes":  142185582
+                  },
+                  {
+                      "book":  "skeptic_vol29",
+                      "path":  "skeptic_vol29/skeptic_vol29.pdf",
+                      "bytes":  422271533
+                  },
+                  {
+                      "book":  "skeptic_vol29",
+                      "path":  "skeptic_vol29/skeptic_vol29_sm.pdf",
+                      "bytes":  147830730
+                  },
+                  {
+                      "book":  "skeptic_vol30",
+                      "path":  "skeptic_vol30/skeptic_vol30.pdf",
+                      "bytes":  402943325
+                  },
+                  {
+                      "book":  "skeptic_vol30",
+                      "path":  "skeptic_vol30/skeptic_vol30_sm.pdf",
+                      "bytes":  143106377
+                  },
+                  {
+                      "book":  "skeptic_vol31",
+                      "path":  "skeptic_vol31/skeptic_vol31.pdf",
+                      "bytes":  363271748
+                  },
+                  {
+                      "book":  "skeptic_vol31",
+                      "path":  "skeptic_vol31/skeptic_vol31_sm.pdf",
+                      "bytes":  156169893
+                  },
+                  {
+                      "book":  "skeptic_vol32",
+                      "path":  "skeptic_vol32/skeptic_vol32.pdf",
+                      "bytes":  425730292
+                  },
+                  {
+                      "book":  "skeptic_vol32",
+                      "path":  "skeptic_vol32/skeptic_vol32_sm.pdf",
+                      "bytes":  149163102
+                  },
+                  {
+                      "book":  "skeptic_vol33",
+                      "path":  "skeptic_vol33/skeptic_vol33.pdf",
+                      "bytes":  318467746
+                  },
+                  {
+                      "book":  "skeptic_vol33",
+                      "path":  "skeptic_vol33/skeptic_vol33_sm.pdf",
+                      "bytes":  138894210
+                  },
+                  {
+                      "book":  "skeptic_vol34",
+                      "path":  "skeptic_vol34/skeptic_vol34.pdf",
+                      "bytes":  333686629
+                  },
+                  {
+                      "book":  "skeptic_vol34",
+                      "path":  "skeptic_vol34/skeptic_vol34_sm.pdf",
+                      "bytes":  144475341
+                  },
+                  {
+                      "book":  "skeptic_vol35",
+                      "path":  "skeptic_vol35/skeptic_vol35.pdf",
+                      "bytes":  318757290
+                  },
+                  {
+                      "book":  "skeptic_vol35",
+                      "path":  "skeptic_vol35/skeptic_vol35_sm.pdf",
+                      "bytes":  137353993
+                  },
+                  {
+                      "book":  "skeptic_vol36",
+                      "path":  "skeptic_vol36/skeptic_vol36.pdf",
+                      "bytes":  350828962
+                  },
+                  {
+                      "book":  "skeptic_vol36",
+                      "path":  "skeptic_vol36/skeptic_vol36_sm.pdf",
+                      "bytes":  152378684
+                  },
+                  {
+                      "book":  "skeptic_vol37",
+                      "path":  "skeptic_vol37/skeptic_vol37.pdf",
+                      "bytes":  341382919
+                  },
+                  {
+                      "book":  "skeptic_vol37",
+                      "path":  "skeptic_vol37/skeptic_vol37_sm.pdf",
+                      "bytes":  149798394
+                  },
+                  {
+                      "book":  "skeptic_vol38",
+                      "path":  "skeptic_vol38/skeptic_vol38.pdf",
+                      "bytes":  359835555
+                  },
+                  {
+                      "book":  "skeptic_vol38",
+                      "path":  "skeptic_vol38/skeptic_vol38_sm.pdf",
+                      "bytes":  156194627
+                  },
+                  {
+                      "book":  "skeptic_vol39",
+                      "path":  "skeptic_vol39/skeptic_vol39.pdf",
+                      "bytes":  348090101
+                  },
+                  {
+                      "book":  "skeptic_vol39",
+                      "path":  "skeptic_vol39/skeptic_vol39_sm.pdf",
+                      "bytes":  152656682
+                  },
+                  {
+                      "book":  "skeptic_vol40",
+                      "path":  "skeptic_vol40/skeptic_vol40.pdf",
+                      "bytes":  372625563
+                  },
+                  {
+                      "book":  "skeptic_vol40",
+                      "path":  "skeptic_vol40/skeptic_vol40_sm.pdf",
+                      "bytes":  153428781
+                  },
+                  {
+                      "book":  "skeptic_vol41",
+                      "path":  "skeptic_vol41/skeptic_vol41.pdf",
+                      "bytes":  329471569
+                  },
+                  {
+                      "book":  "skeptic_vol41",
+                      "path":  "skeptic_vol41/skeptic_vol41_sm.pdf",
+                      "bytes":  137463560
+                  },
+                  {
+                      "book":  "skeptic_vol42",
+                      "path":  "skeptic_vol42/skeptic_vol42.pdf",
+                      "bytes":  354276598
+                  },
+                  {
+                      "book":  "skeptic_vol42",
+                      "path":  "skeptic_vol42/skeptic_vol42_sm.pdf",
+                      "bytes":  149264949
+                  },
+                  {
+                      "book":  "skeptic_vol43",
+                      "path":  "skeptic_vol43/skeptic_vol43.pdf",
+                      "bytes":  347911766
+                  },
+                  {
+                      "book":  "skeptic_vol43",
+                      "path":  "skeptic_vol43/skeptic_vol43_sm.pdf",
+                      "bytes":  148206836
+                  },
+                  {
+                      "book":  "skeptic_vol44",
+                      "path":  "skeptic_vol44/skeptic_vol44.pdf",
+                      "bytes":  303868726
+                  },
+                  {
+                      "book":  "skeptic_vol44",
+                      "path":  "skeptic_vol44/skeptic_vol44_sm.pdf",
+                      "bytes":  127806462
+                  },
+                  {
+                      "book":  "skeptic_vol45",
+                      "path":  "skeptic_vol45/skeptic_vol45.pdf",
+                      "bytes":  426150186
+                  },
+                  {
+                      "book":  "skeptic_vol45",
+                      "path":  "skeptic_vol45/skeptic_vol45_sm.pdf",
+                      "bytes":  144659350
+                  },
+                  {
+                      "book":  "skeptic_vol46",
+                      "path":  "skeptic_vol46/skeptic_vol46.pdf",
+                      "bytes":  313131032
+                  },
+                  {
+                      "book":  "skeptic_vol46",
+                      "path":  "skeptic_vol46/skeptic_vol46_sm.pdf",
+                      "bytes":  131197561
+                  },
+                  {
+                      "book":  "skeptic_vol47",
+                      "path":  "skeptic_vol47/skeptic_vol47.pdf",
+                      "bytes":  316056953
+                  },
+                  {
+                      "book":  "skeptic_vol47",
+                      "path":  "skeptic_vol47/skeptic_vol47_sm.pdf",
+                      "bytes":  132259323
+                  }
+              ]
+}

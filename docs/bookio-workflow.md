@@ -1,8 +1,10 @@
 # bukio 캡처 → 규격 맞춤 → PDF 생성 워크플로
 
-> 2026-09-23 업데이트: 이 문서는 최초 1~3권 캡처 코어의 사용법을 보존합니다. 이후 35권(6,028쪽) 캡처와 JPEG Q85 전권 압축을 완료했습니다. 재사용 가능한 압축 스킬·패키지는 [저장소 안내](../README.md), 작업 결과는 [작업 기록](../docs/2026-09-23-work-log.md)을 참고하세요.
+> 2026-09-23 업데이트: 이 문서는 최초 1~3권 캡처 코어의 사용법을 보존합니다. 이후 35권(6,028쪽) 캡처와 JPEG Q85 전권 압축을 완료했습니다. 재사용 가능한 압축 스킬·패키지는 [저장소 안내](../README.md), 작업 결과는 [작업 기록](2026-09-23-work-log.md)을 참고하세요.
 
 이 패키지는 이 대화에서 뉴필로소퍼 1~3권에 사용했던 코드와 검증 결과를 정리한 것입니다. 도서 본문, 캡처 이미지, PDF, 로그인 정보는 포함하지 않습니다.
+
+아래 상대경로와 명령은 저장소의 `web2ebook/` 폴더에서 실행하는 것을 기준으로 합니다.
 
 ## 실행 환경
 
@@ -155,7 +157,7 @@ py -m venv .venv
 ## 7. PDF 생성·검증
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/assemble_pdf.py --manifest C:/YOUR_WORK/captures/vol01/manifest.json --output pdfs/newphilosopher_vol01.pdf --qa-dir C:/YOUR_WORK/captures/vol01/qa-pdf --dpi 300
+.\.venv\Scripts\python.exe scripts/assemble_pdf.py --manifest C:/YOUR_WORK/captures/vol01/manifest.json --output output/newphilosopher_vol01/newphilosopher_vol01.pdf --qa-dir C:/YOUR_WORK/captures/vol01/qa-pdf --dpi 300
 ```
 
 권별 `--manifest`, `--output`, `--qa-dir`를 바꾸어 실행합니다. 파일명은 `newphilosopher_vol01.pdf`처럼 두 자리 권수를 사용합니다.
@@ -166,7 +168,7 @@ py -m venv .venv
 
 ```powershell
 # 2권에서 직접 확인했던 동일 안쪽 표지: 화면 페이지 2와 171
-.\.venv\Scripts\python.exe scripts/assemble_pdf.py --manifest C:/YOUR_WORK/captures/vol02/manifest.json --output pdfs/newphilosopher_vol02.pdf --qa-dir C:/YOUR_WORK/captures/vol02/qa-pdf --dpi 300 --allow-duplicate-pages 2,171
+.\.venv\Scripts\python.exe scripts/assemble_pdf.py --manifest C:/YOUR_WORK/captures/vol02/manifest.json --output output/newphilosopher_vol02/newphilosopher_vol02.pdf --qa-dir C:/YOUR_WORK/captures/vol02/qa-pdf --dpi 300 --allow-duplicate-pages 2,171
 ```
 
 생성 후 `qa-pdf/verification.json`, PDF에서 렌더링한 축소 모음과 대표 페이지를 확인합니다. 자동 검사만으로 화면 내용의 정확성을 판단할 수 없으므로 육안 확인이 필요합니다.

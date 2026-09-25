@@ -1,4 +1,5 @@
 Pillow==12.3.0
-reportlab==4.4.9
+Markdown==3.10.3
 pypdf==6.10.0
+reportlab==4.4.9
 pypdfium2==5.13.0
