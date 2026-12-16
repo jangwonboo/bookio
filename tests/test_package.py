@@ -15,12 +15,12 @@ from pypdf import PdfReader
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
-from package_skill import WEB2EBOOK_FILES
+from package_skill import WEB2EBOOK_FILES, VERSIONS
 
 
 class PackageTests(unittest.TestCase):
     def test_archive_and_isolated_execution(self):
-        archive=ROOT/'dist/web2ebook-2.0.0.skill'
+        archive=ROOT/'dist'/f'web2ebook-{VERSIONS["web2ebook"]}.skill'
         self.assertEqual(archive.read_bytes(),archive.with_suffix('.zip').read_bytes())
         expected={f'web2ebook/{p}' for p in WEB2EBOOK_FILES}
         with tempfile.TemporaryDirectory(prefix='bookio-skill-install-') as name:

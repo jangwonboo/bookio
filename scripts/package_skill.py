@@ -14,10 +14,11 @@ WEB2EBOOK_FILES = (
     'scripts/draft_ocr.py', 'scripts/crop_images.py', 'scripts/build_ebook.py',
     'scripts/build_image_pdf.py', 'scripts/assemble_bookio_pdf.py',
     'scripts/compress_pdf.py', 'scripts/kindle_assemble_pdf.py',
-    'scripts/build_kindle_pdf.py', 'scripts/capture_kindle.mjs',
+    'scripts/build_kindle_pdf.py', 'scripts/capture_kindle.mjs', 'scripts/crop_viewport.py',
+    'scripts/chrome_session.mjs',
 )
 SKILL_FILES = {'web2ebook': WEB2EBOOK_FILES}
-VERSIONS = {'web2ebook': '2.0.0'}
+VERSIONS = {'web2ebook': '2.0.3'}
 
 
 def build(destination, version, skill_name='web2ebook'):

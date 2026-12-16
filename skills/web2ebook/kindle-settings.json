@@ -6,6 +6,11 @@
     "zoom_and_device_pixel_ratio": "preserve_current",
     "reader_font_and_layout": "preserve_current",
     "crop": "renderer_only_without_controls",
+    "browser_capture": "unchanged_viewport_without_clip",
+    "crop_processing": "offline_after_capture",
+    "screenshots_per_screen": 1,
+    "layout_changes_during_capture": false,
+    "reuse_capture_for_ocr": true,
     "resize_images": false,
     "restore_reading_position": true
   },

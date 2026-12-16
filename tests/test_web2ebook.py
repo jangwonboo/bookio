@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import io
 import json
 from pathlib import Path
 import re
@@ -12,7 +13,7 @@ import unittest
 from xml.etree import ElementTree as ET
 from zipfile import ZIP_STORED, ZipFile
 
-from PIL import Image
+from PIL import Image, ImageDraw
 from pypdf import PdfReader
 
 
@@ -21,6 +22,33 @@ SCRIPTS = ROOT / "skills" / "web2ebook" / "scripts"
 
 
 class Web2EbookTests(unittest.TestCase):
+    def test_offline_viewport_crop_excludes_controls_and_checks_scale(self) -> None:
+        # Native 1.25x viewport with red top/bottom controls and a green renderer.
+        image = Image.new('RGB', (125, 150), 'red')
+        ImageDraw.Draw(image).rectangle((13, 25, 112, 124), fill=(0, 180, 0))
+        png = io.BytesIO()
+        image.save(png, format='PNG')
+        geometry = {'viewport': [100, 120], 'pixelScale': 1.25,
+                    'clip': {'x': 10, 'y': 20, 'width': 80, 'height': 80}}
+        command = [sys.executable, str(SCRIPTS / 'crop_viewport.py'), '--geometry']
+        result = subprocess.run(command + [json.dumps(geometry)], input=png.getvalue(), capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with Image.open(io.BytesIO(result.stdout)) as cropped:
+            self.assertEqual(cropped.size, (100, 100))
+            self.assertEqual(cropped.format, 'JPEG')
+            for r, g, b in cropped.getdata():
+                self.assertLess(r, 5)
+                self.assertGreater(g, 175)
+                self.assertLess(b, 5)
+        geometry['pixelScale'] = 1
+        wrong_scale = subprocess.run(command + [json.dumps(geometry)], input=png.getvalue(), capture_output=True)
+        self.assertNotEqual(wrong_scale.returncode, 0)
+        self.assertIn(b'scale changed', wrong_scale.stderr)
+        geometry['clip']['y'] = 60
+        outside = subprocess.run(command + [json.dumps(geometry)], input=png.getvalue(), capture_output=True)
+        self.assertNotEqual(outside.returncode, 0)
+        self.assertIn(b'fit inside', outside.stderr)
+
     def run_script(self, name: str, *args: object) -> None:
         result = subprocess.run([sys.executable, str(SCRIPTS / name), *map(str, args)],
                                 capture_output=True, text=True, encoding="utf-8")

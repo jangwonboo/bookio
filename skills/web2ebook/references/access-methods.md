@@ -2,6 +2,49 @@
 
 These are two ways to operate the same user-visible reader. The output pipeline should consume the same ordered captures and visible text regardless of which control method succeeds.
 
+## Keep one approved Chrome connection
+
+Chrome's ordinary-profile remote debugging approval applies to a connection, not
+each page command. Repeated short-lived WebSocket scripts can repeatedly prompt
+the user. Reuse the same approved transport for inspection, library navigation,
+tab attachment and the requested task. Do not open parallel browser clients or
+reconnect for status checks. On a command timeout, inspect live state through the
+same connection before retrying an action that might already have succeeded.
+
+If no persistent browser tool is available, run the packaged JSON-lines bridge
+once in an interactive process (Node 22+ with built-in WebSocket):
+
+```text
+node <skill>/scripts/chrome_session.mjs [path/to/DevToolsActivePort]
+```
+
+In Codex, launch with `exec_command(tty: true)` and keep the returned process
+session ID. Send subsequent commands with `write_stdin` to that SAME session,
+ending each JSON command with a newline. Do not pipe a finite script into the
+bridge: stdin closing also closes Chrome's connection. Wait for `event: ready`;
+if approval is pending, keep this process alive rather than starting another.
+
+```json
+{"id":"tabs","method":"Target.getTargets"}
+{"id":"attach","method":"Target.attachToTarget","params":{"targetId":"observed-target-id","flatten":true}}
+{"id":"title","method":"Runtime.evaluate","sessionId":"returned-session-id","params":{"expression":"document.title","returnByValue":true}}
+{"id":"status","action":"status"}
+```
+
+Replies preserve the caller's `id`. The bridge creates one browser WebSocket,
+keeps it open between commands and never automatically reconnects. A protocol
+command timeout leaves the connection open. Approval expiry or browser closure
+ends the bridge; report that condition before deliberately starting a new one.
+Preserve its process/session handle in handoff notes if continuing browser work.
+Send `{"id":"end","action":"close"}` when browser work is finished. Closing
+the connection, Chrome or its host process means a future connection may need
+approval again. Do not promise permanent approval or change Chrome security
+settings to suppress the dialog.
+
+Official explanation: [Chrome DevTools MCP existing-browser sessions](https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session).
+
+## Control methods
+
 | Capability | Connected browser tab | Ordinary tab through desktop UI |
 | --- | --- | --- |
 Screenshot and page turns | Yes; tab screenshot and browser actions | Yes; screen capture, click and key input |

@@ -1,9 +1,59 @@
 /** Capture the visible Kindle reader through a supported Codex browser Tab.
  * No resource downloads or DOM mutations. Preserve the current viewport,
  * inspect the first screenshot, then call captureNext() for consecutive screens.
+ * Capture the unchanged view once per page and crop offline; reuse it for OCR.
  */
+
+/** Adapt one already-approved, persistent CDP session; never launch another browser.
+ * send(method, params) must route to the user's existing reader target.
+ */
+export function createCdpKindleTab({ send, python = 'python', cropViewport }) {
+  if (typeof send !== 'function') throw new Error('Provide an attached CDP session');
+  const crop = cropViewport || (async (bytes, geometry) => {
+    const { execFile } = await import('node:child_process');
+    const { fileURLToPath } = await import('node:url');
+    const helper = fileURLToPath(new URL('./crop_viewport.py', import.meta.url));
+    return new Promise((resolve, reject) => {
+      const child = execFile(python, [helper, '--geometry', JSON.stringify(geometry)], {
+        encoding: 'buffer', maxBuffer: 64 * 1024 * 1024, windowsHide: true
+      }, (error, stdout, stderr) => {
+        if (error) reject(new Error(`Offline viewport crop failed: ${stderr.toString() || error.message}`));
+        else resolve(stdout);
+      });
+      child.stdin.on('error', () => {}); // execFile reports early helper exits.
+      child.stdin.end(bytes);
+    });
+  });
+  return {
+    playwright: { evaluate: async fn => {
+      const response = await send('Runtime.evaluate', {
+        expression: `(${fn.toString()})()`, returnByValue: true, awaitPromise: true
+      });
+      if (response.exceptionDetails) throw new Error(JSON.stringify(response.exceptionDetails));
+      return response.result.value;
+    } },
+    ax: { pressKey: async (_, key) => {
+      if (!['ArrowRight', 'ArrowLeft'].includes(key)) throw new Error('Unsupported page key');
+      const params = { key, code: key, windowsVirtualKeyCode: key === 'ArrowRight' ? 39 : 37 };
+      await send('Input.dispatchKeyEvent', { ...params, type: 'keyDown' });
+      await send('Input.dispatchKeyEvent', { ...params, type: 'keyUp' });
+    } },
+    screenshot: async ({ clip }) => {
+      const metadata = await send('Runtime.evaluate', {
+        expression: '({ viewport: [innerWidth, innerHeight], pixelScale: devicePixelRatio })',
+        returnByValue: true
+      });
+      if (metadata.exceptionDetails) throw new Error(JSON.stringify(metadata.exceptionDetails));
+      const response = await send('Page.captureScreenshot', {
+        format: 'png', fromSurface: false, captureBeyondViewport: false
+      });
+      return crop(Buffer.from(response.data, 'base64'), { clip, ...metadata.result.value });
+    }
+  };
+}
+
 export async function createKindleCapture({ tab, directory, title, sourceUrl,
-  count = 10, width, height, dpi = 200 }) {
+  count = 10, width, height, dpi = 200, pixelScale = 1 }) {
   const fs = await import('node:fs/promises');
   const path = await import('node:path');
   const { createHash } = await import('node:crypto');
@@ -11,10 +61,12 @@ export async function createKindleCapture({ tab, directory, title, sourceUrl,
   if (!path.isAbsolute(directory)) throw new Error('Use an absolute output directory');
   if (!(count === null || (Number.isSafeInteger(count) && count > 0))
       || ![width, height].every(n => Number.isSafeInteger(n) && n > 0)
-      || !Number.isFinite(dpi) || dpi <= 0) throw new Error('Invalid capture settings');
+      || !Number.isFinite(dpi) || dpi <= 0
+      || !Number.isFinite(pixelScale) || pixelScale <= 0) throw new Error('Invalid capture settings');
   const hash = value => createHash('sha256').update(value).digest('hex');
   const manifest = { title, source_url: sourceUrl, expected_pages: count,
-    capture_width: width, capture_height: height, dpi,
+    capture_width: Math.round(width * pixelScale), capture_height: Math.round(height * pixelScale), dpi,
+    capture_policy: 'single capture; offline renderer crop; read-only pre/post checks',
     status: 'capturing',
     pagination: 'Consecutive reader screens from the current position', pages: [] };
   await fs.mkdir(directory, { recursive: true });
@@ -22,6 +74,7 @@ export async function createKindleCapture({ tab, directory, title, sourceUrl,
   await fs.writeFile(manifestPath, JSON.stringify(manifest, null, 2), { flag: 'wx' });
   let previousContent = null;
   let pendingNavigation = false;
+  let baselineLayout = null;
 
   async function state() {
     return tab.playwright.evaluate(() => {
@@ -34,8 +87,17 @@ export async function createKindleCapture({ tab, directory, title, sourceUrl,
           && Number(s.opacity) > 0 && b.width > 0 && b.height > 0;
       };
       const images = Array.from(root.querySelectorAll('img')).filter(visible);
+      const controls = Array.from(document.querySelectorAll(
+        '#top-menu-bar, #reader-header .fixed-book-title span, ion-footer, '
+        + '.bottom-chrome, button.chevron, [role="dialog"], ion-modal'
+      )).filter(visible).filter(e => {
+        const b = e.getBoundingClientRect();
+        return Math.min(b.right, r.right) > Math.max(b.left, r.left)
+          && Math.min(b.bottom, r.bottom) > Math.max(b.top, r.top);
+      }).map(e => e.id || e.tagName.toLowerCase() + '.' + String(e.className));
       return { clip: { x: r.x, y: r.y, width: r.width, height: r.height },
-        viewport: [innerWidth, innerHeight], dpr: devicePixelRatio,
+        viewport: [innerWidth, innerHeight], dpr: devicePixelRatio, scroll: [scrollX, scrollY],
+        controls,
         location: document.querySelector('ion-footer')?.innerText || '',
         content: JSON.stringify({ text: root.innerText,
           images: images.map(i => [i.currentSrc, i.naturalWidth, i.naturalHeight]) }),
@@ -43,6 +105,13 @@ export async function createKindleCapture({ tab, directory, title, sourceUrl,
           && (images.length > 0 || root.innerText.trim().length > 0)
           && document.fonts.status === 'loaded' };
     });
+  }
+
+  const layoutKey = s => JSON.stringify([s.clip, s.viewport, s.dpr, s.scroll]);
+  function requireCleanLayout(s) {
+    if (s.controls?.length) throw new Error('Reader controls overlap the crop; dismiss via reader UI before retrying');
+    if (baselineLayout !== null && layoutKey(s) !== baselineLayout)
+      throw new Error('Reader layout changed; restore original bounds, viewport, DPR and scroll before retrying');
   }
 
   async function stableState() {
@@ -98,23 +167,26 @@ export async function createKindleCapture({ tab, directory, title, sourceUrl,
         await tab.ax.pressKey(null, 'ArrowRight');
       }
       const s = await stableState();
+      requireCleanLayout(s);
       const { x, y } = s.clip;
       if (s.clip.width !== width || s.clip.height !== height || x < 0 || y < 0
           || x + width > s.viewport[0] || y + height > s.viewport[1])
         throw new Error('Renderer bounds changed; inspect without changing viewport');
+      baselineLayout ??= layoutKey(s);
       const bytes = await tab.screenshot({ clip: s.clip });
-      await delay(300);
-      const confirmation = await tab.screenshot({ clip: s.clip });
-      if (hash(bytes) !== hash(confirmation)) throw new Error('Rendered screen still changing; retry without advancing');
+      const confirmation = await state();
+      requireCleanLayout(confirmation);
+      if (!confirmation.ready || confirmation.content !== s.content || confirmation.location !== s.location)
+        throw new Error('Rendered screen changed during capture; retry without advancing');
       const dimensions = jpegSize(bytes);
-      if (dimensions[0] !== width || dimensions[1] !== height)
+      if (dimensions[0] !== manifest.capture_width || dimensions[1] !== manifest.capture_height)
         throw new Error('Screenshot pixel size differs from target; check browser scale');
       const digest = hash(bytes);
       if (manifest.pages.some(p => p.sha256 === digest)) throw new Error('Duplicate screenshot');
       const file = `${String(index).padStart(3, '0')}.jpg`;
       await fs.writeFile(path.join(directory, file), bytes, { flag: 'wx' });
       manifest.pages.push({ index, file, sha256: digest, location: s.location,
-        clip: s.clip, viewport: s.viewport, device_pixel_ratio: s.dpr,
+        clip: s.clip, viewport: s.viewport, device_pixel_ratio: s.dpr, scroll: s.scroll,
         captured_at: new Date().toISOString() });
       if (count !== null && index === count) manifest.status = 'complete';
       await fs.writeFile(manifestPath, JSON.stringify(manifest, null, 2));

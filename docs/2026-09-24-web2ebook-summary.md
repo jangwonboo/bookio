@@ -20,7 +20,7 @@
 
 `skills/web2ebook/`은 특정 책·사이트·화면 크기·DPI를 가정하지 않는다. 지원되는 브라우저 도구로 사용자가 열람 가능한 DOM 텍스트나 렌더링 화면을 수집하고, `draft_ocr.py`로 화면별 초안과 출처 기록을 만든다. 검수한 그림 좌표는 `crop_images.py`로 원본 픽셀 크기의 PNG로 분리한다. 문장·문단 연결, 제목 계층, 강조, 인용, 표·캡션 위치를 원본과 검토한 `reviewed.md`에서 `build_ebook.py`가 `.txt`, `.md`, `.html`, `.epub`을 생성한다. 사이트별 페이지 이동과 캡처는 관찰한 리더에 맞춰 수행해야 한다.
 
-스킬 원본은 `skills/web2ebook/`, 설치본은 사용자 Codex skills 폴더, 현재 배포물은 `dist/web2ebook-2.0.0.skill`·`.zip`·`.sha256`에 둔다. 패키지는 허용한 스킬 파일만 담고 책 본문·캡처·인증 상태를 포함하지 않는다.
+스킬 원본은 `skills/web2ebook/`, 설치본은 사용자 Codex skills 폴더, 현재 배포물은 `dist/web2ebook-2.0.3.skill`·`.zip`·`.sha256`에 둔다. 패키지는 허용한 스킬 파일만 담고 책 본문·캡처·인증 상태를 포함하지 않는다.
 
 ## 검증과 범위
 

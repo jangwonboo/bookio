@@ -12,12 +12,12 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from package_skill import WEB2EBOOK_FILES
+from package_skill import WEB2EBOOK_FILES, VERSIONS
 
 
 class Web2EbookPackageTests(unittest.TestCase):
     def test_allowlist_and_isolated_build(self) -> None:
-        archive = ROOT / "dist" / "web2ebook-2.0.0.skill"
+        archive = ROOT / "dist" / f"web2ebook-{VERSIONS['web2ebook']}.skill"
         self.assertEqual(archive.read_bytes(), archive.with_suffix(".zip").read_bytes())
         with tempfile.TemporaryDirectory() as directory:
             work = Path(directory)
