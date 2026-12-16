@@ -14,7 +14,7 @@
 | Kindle Markdown 시험 | 형태가 다른 10개 화면에서 OCR·그림 분리·원본 비교. 이후 처음 20개 화면을 연속 문단과 제목·기울임·인용·그림으로 정리한 Markdown·HTML·TXT 및 감사 기록 생성. |
 | Kindle EPUB 시험 | 처음 20화면 Markdown을 EPUB 3으로 변환. 기존 시험본 `web2ebook/output/kindle_switch_first20.epub`은 481,940바이트. 새 범용 변환기로 재생성한 시험본도 내부 구조와 이미지 링크를 검증했다. |
 
-현지 완성본은 `web2ebook/output/<책이름>/`에, 원본 화면은 `web2ebook/captures/`에 있다. 이 폴더들은 Git에서 제외한다. 원본 Kindle 화면 20개에는 본문 삽화가 없어서 표지와 출판사 마크 2개만 별도 이미지로 보존했다. Kindle 텍스트는 리더 DOM의 네이티브 본문이 아니라 렌더링된 이미지에 대한 OCR과 원본 대조로 생성했다. 정확한 원본 글꼴 종류는 화면만으로 확정할 수 없고, HTML/EPUB의 Georgia는 근사치다.
+현지 완성본은 `web2ebook/output/<책이름>/`에, 원본 화면은 `web2ebook/captures/`에 있었으나 2026-12-16에 삭제했다. 이 폴더들은 Git에서 제외한다. 원본 Kindle 화면 20개에는 본문 삽화가 없어서 표지와 출판사 마크 2개만 별도 이미지로 보존했다. Kindle 텍스트는 리더 DOM의 네이티브 본문이 아니라 렌더링된 이미지에 대한 OCR과 원본 대조로 생성했다. 정확한 원본 글꼴 종류는 화면만으로 확정할 수 없고, HTML/EPUB의 Georgia는 근사치다.
 
 ## 재사용 가능한 스킬
 
